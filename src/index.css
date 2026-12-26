@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+:root {
+  --golden-ratio: 1.618;
+  --golden-major: 61.8%;
+  --golden-minor: 38.2%;
+
+  /* Golden Ratio Modular Spacing Scale (base 1rem = 16px) */
+  --space-phi-xs: 0.382rem;  /* ~6.1px */
+  --space-phi-sm: 0.618rem;  /* ~9.9px */
+  --space-phi-md: 1rem;      /* 16px */
+  --space-phi-lg: 1.618rem;  /* ~25.9px */
+  --space-phi-xl: 2.618rem;  /* ~41.9px */
+  --space-phi-2xl: 4.236rem; /* ~67.8px */
+
+  /* Golden Ratio Typography Scale */
+  --text-phi-sm: 0.875rem;
+  --text-phi-base: 1rem;
+  --text-phi-lg: 1.25rem;
+  --text-phi-xl: 1.618rem;
+  --text-phi-2xl: 2.618rem;
+}
+
+@theme {
+  --color-clinic-50: #f0f9ff;
+  --color-clinic-100: #e0f2fe;
+  --color-clinic-500: #0ea5e9;
+  --color-clinic-600: #0284c7;
+  --color-clinic-700: #0369a1;
+  --color-clinic-900: #0c4a6e;
+  --spacing-phi-sm: 0.618rem;
+  --spacing-phi-md: 1rem;
+  --spacing-phi-lg: 1.618rem;
+  --spacing-phi-xl: 2.618rem;
+  --aspect-golden: 1.618 / 1;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased selection:bg-sky-100 selection:text-sky-900;
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+}
+
+/* Golden Ratio Two-Column Layout Utility */
+.golden-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-phi-lg);
+}
+
+@media (min-width: 1024px) {
+  .golden-grid {
+    grid-template-columns: 61.8fr 38.2fr;
+  }
+}
+
+.golden-card-aspect {
+  aspect-ratio: 1.618 / 1;
+}

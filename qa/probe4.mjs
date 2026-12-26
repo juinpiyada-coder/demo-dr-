@@ -1,0 +1,37 @@
+import { createRequire } from 'node:module';
+const require = createRequire(import.meta.url);
+const { chromium } = require('C:/Users/Admin/AppData/Local/npm-cache/_npx/e41f203b7505f1fb/node_modules/playwright');
+const BASE = 'http://localhost:5173';
+const browser = await chromium.launch({ executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe', headless: true });
+const context = await browser.newContext({ viewport: { width: 1440, height: 900 } });
+const page = await context.newPage();
+page.setDefaultTimeout(30000);
+const gotoRoute = async (p) => { await page.goto(BASE + p, { waitUntil: 'networkidle', timeout: 30000 }); await page.waitForTimeout(120); };
+const fillFields = async (modal, fields) => { for (const [name, val] of Object.entries(fields)) { const loc = modal.locator(`[name="${name}"]`); const tag = await loc.evaluate((el) => el.tagName); if (tag === 'SELECT') await loc.selectOption(val && typeof val === 'object' ? val : String(val)); else await loc.fill(String(val)); } };
+
+// mimic NAV-005..007
+await gotoRoute('/');
+console.log('title', await page.title());
+await gotoRoute('/');
+await page.locator('select[aria-label="Validation Language"]').selectOption('bn');
+await page.reload({ waitUntil: 'networkidle' });
+console.log('lang after reload', await page.locator('select[aria-label="Validation Language"]').inputValue());
+await page.locator('select[aria-label="Validation Language"]').selectOption('en');
+await gotoRoute('/patients');
+await page.getByRole('button', { name: 'Register Patient', exact: true }).first().click();
+const m = page.locator('form').first();
+await m.waitFor();
+await fillFields(m, { name: 'Reset Check', email: 'reset.check@example.com', phone: '9876511111', dob: '1990-01-01', gender: 'Male', bloodGroup: 'A+', emergencyContact: '9876522222', pinCode: '700001', address: '1 Reset Street, Kolkata' });
+await m.locator('button[type=submit]').click();
+const t = Date.now();
+await page.locator('form').first().waitFor({ state: 'detached', timeout: 3500 }).catch((e) => console.log('detach fail', e.message.split('\n')[0]));
+console.log('detached after', Date.now() - t, 'ms');
+const toast = page.locator('div.fixed.bottom-5.right-5');
+await toast.waitFor({ state: 'visible', timeout: 2000 }).catch((e) => console.log('toast fail', e.message.split('\n')[0]));
+console.log('toast after', Date.now() - t, 'ms', JSON.stringify(await toast.allTextContents()));
+console.log('rows after toast:', JSON.stringify(await page.locator('tbody tr').allTextContents()));
+console.log('rowByText count:', await page.locator('tbody tr', { hasText: 'Reset Check' }).count());
+await page.waitForTimeout(400);
+console.log('rows after +400ms:', JSON.stringify(await page.locator('tbody tr').allTextContents()));
+console.log('storage names:', await page.evaluate(() => JSON.parse(localStorage.getItem('clinic_erp_golden_data_v1')).patients.map((p) => p.id + ':' + p.name + ':' + p.email)));
+await browser.close();

@@ -1,0 +1,389 @@
+[
+  {
+    "id": "U-EMAIL-01",
+    "module": "Common Rules",
+    "desc": "Valid email formats accepted and normalized",
+    "expected": "null for valid emails; normalizeEmail lowercases and trims",
+    "actual": "user@example.com, USER@Example.COM, padded address accepted; normalization verified",
+    "status": "PASS",
+    "notes": ""
+  },
+  {
+    "id": "U-EMAIL-02",
+    "module": "Common Rules",
+    "desc": "Invalid email formats rejected",
+    "expected": "Non-empty error for each malformed email",
+    "actual": "6 malformed addresses rejected with \"Please enter a valid email address.\"",
+    "status": "PASS",
+    "notes": ""
+  },
+  {
+    "id": "U-EMAIL-03",
+    "module": "Common Rules",
+    "desc": "Empty / whitespace-only email rejected",
+    "expected": "Required message returned",
+    "actual": "Required error returned for empty and spaces-only values",
+    "status": "PASS",
+    "notes": ""
+  },
+  {
+    "id": "U-PHONE-01",
+    "module": "Common Rules",
+    "desc": "Valid Indian mobile formats accepted",
+    "expected": "null for 10-digit numbers starting 6-9, with +91/spacing/punctuation",
+    "actual": "10-digit, +91, hyphen, parenthesis and 91-prefixed formats accepted",
+    "status": "PASS",
+    "notes": ""
+  },
+  {
+    "id": "U-PHONE-02",
+    "module": "Common Rules",
+    "desc": "Invalid phone values rejected",
+    "expected": "Non-empty error for short, wrong prefix, alphabetic, 11-digit, empty values",
+    "actual": "5 invalid phone patterns rejected",
+    "status": "PASS",
+    "notes": ""
+  },
+  {
+    "id": "U-NAME-01",
+    "module": "Common Rules",
+    "desc": "Name length boundaries",
+    "expected": "1 char rejected; 2 and 100 chars accepted; 101 chars rejected; padded name accepted",
+    "actual": "min/max boundaries verified (1 rejected, 2/100 accepted, 101 rejected)",
+    "status": "PASS",
+    "notes": ""
+  },
+  {
+    "id": "U-NAME-02",
+    "module": "Common Rules",
+    "desc": "Bengali and Hindi names accepted",
+    "expected": "null for Bengali and Devanagari names",
+    "actual": "Names in Bengali and Hindi scripts accepted",
+    "status": "PASS",
+    "notes": ""
+  },
+  {
+    "id": "U-NAME-03",
+    "module": "Common Rules",
+    "desc": "HTML / script / SQL-like / emoji names rejected",
+    "expected": "Non-empty error returned",
+    "actual": "Script-like, SQL-like, emoji and digit-containing names rejected",
+    "status": "PASS",
+    "notes": ""
+  },
+  {
+    "id": "U-NAME-04",
+    "module": "Common Rules",
+    "desc": "Whitespace-only name rejected",
+    "expected": "Required message",
+    "actual": "Spaces-only input returns required error",
+    "status": "PASS",
+    "notes": ""
+  },
+  {
+    "id": "U-PIN-01",
+    "module": "Common Rules",
+    "desc": "PIN code validation",
+    "expected": "6 digits, first digit non-zero accepted; otherwise rejected; optional empty allowed",
+    "actual": "Valid 700016 accepted; 5 malformed PINs rejected; empty optional allowed",
+    "status": "PASS",
+    "notes": ""
+  },
+  {
+    "id": "U-DOB-01",
+    "module": "Common Rules",
+    "desc": "Date of birth: valid, future and age limits",
+    "expected": "Valid past date accepted; future and >120 years rejected",
+    "actual": "1990-05-15 accepted; future and 176-year-old DOB rejected",
+    "status": "PASS",
+    "notes": ""
+  },
+  {
+    "id": "U-DOB-02",
+    "module": "Common Rules",
+    "desc": "Impossible calendar dates rejected for DOB",
+    "expected": "Error for 2026-02-30 and 2025-02-29",
+    "actual": "Impossible calendar dates rejected",
+    "status": "PASS",
+    "notes": ""
+  },
+  {
+    "id": "U-DOB-03",
+    "module": "Common Rules",
+    "desc": "Leap day accepted",
+    "expected": "null for 2024-02-29",
+    "actual": "2024-02-29 accepted",
+    "status": "PASS",
+    "notes": ""
+  },
+  {
+    "id": "U-DATE-01",
+    "module": "Common Rules",
+    "desc": "Generic date rules (past/future flags, malformed dates)",
+    "expected": "Flags honoured; malformed/impossible dates rejected",
+    "actual": "Past/future flags and malformed/impossible date rejection verified",
+    "status": "PASS",
+    "notes": ""
+  },
+  {
+    "id": "U-NUM-01",
+    "module": "Common Rules",
+    "desc": "Numeric rules: bounds, negatives, NaN, empty",
+    "expected": "Zero allowed at min 0; negatives/max overflow/non-numeric rejected",
+    "actual": "0 accepted; -1, overflow, Infinity, text and whitespace rejected",
+    "status": "PASS",
+    "notes": ""
+  },
+  {
+    "id": "U-NUM-02",
+    "module": "Common Rules",
+    "desc": "Decimal precision enforcement",
+    "expected": "2 decimals accepted, 3 rejected; precision 0 rejects decimals",
+    "actual": "Precision limits enforced (10.12 ok, 10.123 rejected, 1.5 rejected at precision 0)",
+    "status": "PASS",
+    "notes": ""
+  },
+  {
+    "id": "U-TEXT-01",
+    "module": "Common Rules",
+    "desc": "Textarea length and whitespace rules",
+    "expected": "Required, min/max enforced; valid text accepted",
+    "actual": "Required, whitespace, min and max textarea rules verified",
+    "status": "PASS",
+    "notes": ""
+  },
+  {
+    "id": "U-SELECT-01",
+    "module": "Common Rules",
+    "desc": "Dropdown option whitelist",
+    "expected": "Value outside allowed options rejected; allowed and optional-empty accepted",
+    "actual": "Unsupported option \"Robot\" and empty required selection rejected",
+    "status": "PASS",
+    "notes": ""
+  },
+  {
+    "id": "U-PWD-01",
+    "module": "Common Rules",
+    "desc": "Password strength rule",
+    "expected": "Weak password rejected; strong password accepted; score 5 for strong input",
+    "actual": "Weak rejected, Strong@123 accepted with strength score 5",
+    "status": "PASS",
+    "notes": ""
+  },
+  {
+    "id": "U-I18N-01",
+    "module": "Translations",
+    "desc": "All translation keys present in English, Bengali and Hindi",
+    "expected": "Same key set in all three dictionaries; every message non-empty",
+    "actual": "28 keys verified across en/bn/hi; no missing or empty messages",
+    "status": "PASS",
+    "notes": ""
+  },
+  {
+    "id": "U-I18N-02",
+    "module": "Translations",
+    "desc": "Unknown language/key fallback",
+    "expected": "Unknown language falls back to English; unknown key returns default",
+    "actual": "Fallbacks verified (unknown language -> English, unknown key -> \"Invalid value.\")",
+    "status": "PASS",
+    "notes": ""
+  },
+  {
+    "id": "U-I18N-03",
+    "module": "Translations",
+    "desc": "Bengali and Hindi messages use native scripts",
+    "expected": "bn email message contains Bengali characters; hi email message contains Devanagari",
+    "actual": "Native-script rendering verified for bn and hi",
+    "status": "PASS",
+    "notes": ""
+  },
+  {
+    "id": "U-BILL-01",
+    "module": "Billing",
+    "desc": "Seed invoice totals: fee 1200 + extra 300 - discount 100 + 5% tax",
+    "expected": "subtotal 1500, tax 70, total 1470, due 0 for paid 1470",
+    "actual": "subtotal 1500, tax 70, total 1470, due 0",
+    "status": "PASS",
+    "notes": ""
+  },
+  {
+    "id": "U-BILL-02",
+    "module": "Billing",
+    "desc": "Totals with empty values and with 18% tax",
+    "expected": "Empty values -> 0; fee 1000, discount 100, tax 18 -> total 1062, due 1062",
+    "actual": "Empty -> 0; 900 taxable + 18% = 1062 total, due 1062",
+    "status": "PASS",
+    "notes": ""
+  },
+  {
+    "id": "U-BILL-03",
+    "module": "Billing",
+    "desc": "Rounding of tax and total to 2 decimal places",
+    "expected": "fee 999.99, tax 18 -> tax 180, total 1179.99",
+    "actual": "tax 180, total 1179.99",
+    "status": "PASS",
+    "notes": ""
+  },
+  {
+    "id": "U-BILL-04",
+    "module": "Billing",
+    "desc": "Billing schema rejects negative fee/additional charges and tax > 100",
+    "expected": "Errors returned for each invalid value",
+    "actual": "Negative fee, negative additional charge and 101% tax rejected",
+    "status": "PASS",
+    "notes": ""
+  },
+  {
+    "id": "U-BILL-05",
+    "module": "Billing",
+    "desc": "Discount cannot exceed subtotal; paid cannot exceed net payable",
+    "expected": "Both cross-field checks return errors",
+    "actual": "Discount 1300 rejected, 1200 accepted; paid 1200 rejected, 1155 accepted (total 1155)",
+    "status": "PASS",
+    "notes": ""
+  },
+  {
+    "id": "U-BILL-06",
+    "module": "Billing",
+    "desc": "Duplicate invoice number rejected on create, allowed for self on edit",
+    "expected": "Duplicate error for new record and for other record; null when editing same id",
+    "actual": "Duplicate create rejected; self-edit allowed; collision with another invoice rejected",
+    "status": "PASS",
+    "notes": ""
+  },
+  {
+    "id": "U-BILL-07",
+    "module": "Billing",
+    "desc": "Invalid payment method and payment status rejected",
+    "expected": "Errors for unsupported method/status values",
+    "actual": "Unsupported method \"Bitcoin\" and status \"Settled\" rejected",
+    "status": "PASS",
+    "notes": ""
+  },
+  {
+    "id": "U-PAT-01",
+    "module": "Patients",
+    "desc": "Duplicate patient email and phone rejected; self-edit allowed",
+    "expected": "Duplicate error for existing email/phone on create; null when id matches",
+    "actual": "Cross-record duplicates rejected; unique and self-edit values accepted",
+    "status": "PASS",
+    "notes": ""
+  },
+  {
+    "id": "U-PAT-02",
+    "module": "Patients",
+    "desc": "Unsupported gender / blood group rejected by schema",
+    "expected": "Errors returned for invalid values",
+    "actual": "Unsupported gender and blood group ZZ+ rejected",
+    "status": "PASS",
+    "notes": ""
+  },
+  {
+    "id": "U-APT-01",
+    "module": "Appointments",
+    "desc": "End time must be after start time; past dates restricted by status",
+    "expected": "Errors for end<=start and past date when Scheduled; past allowed when Completed/Cancelled",
+    "actual": "endTime 10:00/09:30 rejected, 10:30 accepted; past date rejected for Scheduled, allowed for Completed/Cancelled",
+    "status": "PASS",
+    "notes": ""
+  },
+  {
+    "id": "U-APT-02",
+    "module": "Appointments",
+    "desc": "Required selections and whitelisted options enforced",
+    "expected": "Errors for missing patient/doctor, wrong department, invalid status/type",
+    "actual": "Missing patient/doctor and invalid department/status/type rejected",
+    "status": "PASS",
+    "notes": ""
+  },
+  {
+    "id": "U-PRES-01",
+    "module": "Prescriptions",
+    "desc": "Duration boundaries and follow-up date rules",
+    "expected": "Duration 0, 366 and 1.5 rejected, 5 accepted; past follow-up rejected, empty accepted",
+    "actual": "duration 0/366/1.5/-3 rejected, 5 accepted; past follow-up rejected; empty and today accepted",
+    "status": "PASS",
+    "notes": ""
+  },
+  {
+    "id": "U-PRES-02",
+    "module": "Prescriptions",
+    "desc": "Diagnosis, medicine, dosage and frequency validation",
+    "expected": "Whitespace-only/short diagnosis rejected; 1-char medicine rejected; missing dosage/frequency rejected",
+    "actual": "Invalid diagnosis/medicineName/dosage/frequency rejected; valid values accepted",
+    "status": "PASS",
+    "notes": ""
+  },
+  {
+    "id": "U-PHM-01",
+    "module": "Pharmacy",
+    "desc": "Selling price below purchase price rejected; selling equal allowed",
+    "expected": "Errors for selling<purchase; null when equal",
+    "actual": "selling 40 rejected; 50 and 60 accepted (purchase 50)",
+    "status": "PASS",
+    "notes": ""
+  },
+  {
+    "id": "U-PHM-02",
+    "module": "Pharmacy",
+    "desc": "Expiry date, stock quantity and batch rules",
+    "expected": "Past expiry rejected; decimal/negative stock rejected; duplicate batch rejected",
+    "actual": "Past/impossible expiry, decimal/negative stock and duplicate batch rejected",
+    "status": "PASS",
+    "notes": ""
+  },
+  {
+    "id": "U-DOC-01",
+    "module": "Doctors",
+    "desc": "Experience, fee, availability and duplicate contact rules",
+    "expected": "Experience 0/70 accepted, 71 and -1 rejected; fee -1 rejected; invalid availability and duplicates rejected",
+    "actual": "Experience/fee/availability bounds and duplicate email/phone checks verified",
+    "status": "PASS",
+    "notes": ""
+  },
+  {
+    "id": "U-STF-01",
+    "module": "Staff",
+    "desc": "Joining date, salary, designation and duplicate email rules",
+    "expected": "Future joining rejected; negative salary rejected; invalid designation rejected; duplicate email rejected",
+    "actual": "Future joining, negative salary, invalid designation and duplicate email rejected",
+    "status": "PASS",
+    "notes": ""
+  },
+  {
+    "id": "U-EXP-01",
+    "module": "Expenses",
+    "desc": "Amount, date, category and payment method rules",
+    "expected": "Amount 0/-5/over max rejected, 0.01 accepted; future date rejected; invalid category/method rejected",
+    "actual": "Amount/date/category/payment-method rules verified",
+    "status": "PASS",
+    "notes": ""
+  },
+  {
+    "id": "U-INV-01",
+    "module": "Inventory",
+    "desc": "Quantity, price, supplier and unit rules",
+    "expected": "Quantity 0 accepted; -1 and 1.5 rejected; negative price rejected; empty supplier rejected; invalid unit rejected",
+    "actual": "Inventory rules verified",
+    "status": "PASS",
+    "notes": ""
+  },
+  {
+    "id": "U-AUTH-01",
+    "module": "Demo Auth",
+    "desc": "Password confirmation, password strength and email rules",
+    "expected": "Mismatch and weak password rejected; valid combination accepted",
+    "actual": "Mismatch, weak password and invalid email rejected; valid combination accepted",
+    "status": "PASS",
+    "notes": ""
+  },
+  {
+    "id": "U-LAB-01",
+    "module": "Laboratory",
+    "desc": "Lab test required fields, price bounds and option whitelist",
+    "expected": "Missing name/category/patient rejected; negative/decimal price rejected; invalid statuses rejected",
+    "actual": "Lab test rules verified",
+    "status": "PASS",
+    "notes": ""
+  }
+]

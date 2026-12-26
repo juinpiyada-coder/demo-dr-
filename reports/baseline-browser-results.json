@@ -1,0 +1,2140 @@
+{
+  "generatedAt": "2026-12-26T08:57:20.044Z",
+  "baseUrl": "http://localhost:5173",
+  "totals": {
+    "FAIL": 39,
+    "PASS": 130,
+    "NOT TESTED": 41
+  },
+  "results": [
+    {
+      "id": "RT-001",
+      "module": "Routes",
+      "desc": "Route / renders with heading and active nav",
+      "expected": "h2 \"Clinic Overview\", active sidebar link \"Dashboard\", no console/page/request errors",
+      "actual": "Assertion failed: runtime/console/request errors: expected 0, got 1",
+      "status": "FAIL",
+      "notes": "runtime/console/request errors: expected 0, got 1",
+      "evidence": "",
+      "console": [
+        "request: http://localhost:5173/favicon.svg net::ERR_ABORTED"
+      ]
+    },
+    {
+      "id": "RT-002",
+      "module": "Routes",
+      "desc": "Route /patients renders with heading and active nav",
+      "expected": "h2 \"Patients\", active sidebar link \"Patients\", no console/page/request errors",
+      "actual": "h2 \"Patients\" rendered; \"Patients\" active; 0 <img> elements checked; 0 runtime errors",
+      "status": "PASS",
+      "notes": "main text length 215 chars",
+      "evidence": ""
+    },
+    {
+      "id": "RT-003",
+      "module": "Routes",
+      "desc": "Route /doctors renders with heading and active nav",
+      "expected": "h2 \"Doctors\", active sidebar link \"Doctors\", no console/page/request errors",
+      "actual": "h2 \"Doctors\" rendered; \"Doctors\" active; 0 <img> elements checked; 0 runtime errors",
+      "status": "PASS",
+      "notes": "main text length 229 chars",
+      "evidence": ""
+    },
+    {
+      "id": "RT-004",
+      "module": "Routes",
+      "desc": "Route /appointments renders with heading and active nav",
+      "expected": "h2 \"Appointments\", active sidebar link \"Appointments\", no console/page/request errors",
+      "actual": "h2 \"Appointments\" rendered; \"Appointments\" active; 0 <img> elements checked; 0 runtime errors",
+      "status": "PASS",
+      "notes": "main text length 185 chars",
+      "evidence": ""
+    },
+    {
+      "id": "RT-005",
+      "module": "Routes",
+      "desc": "Route /prescriptions renders with heading and active nav",
+      "expected": "h2 \"Prescriptions\", active sidebar link \"Prescriptions\", no console/page/request errors",
+      "actual": "h2 \"Prescriptions\" rendered; \"Prescriptions\" active; 0 <img> elements checked; 0 runtime errors",
+      "status": "PASS",
+      "notes": "main text length 182 chars",
+      "evidence": ""
+    },
+    {
+      "id": "RT-006",
+      "module": "Routes",
+      "desc": "Route /billing renders with heading and active nav",
+      "expected": "h2 \"Billing\", active sidebar link \"Billing\", no console/page/request errors",
+      "actual": "h2 \"Billing\" rendered; \"Billing\" active; 0 <img> elements checked; 0 runtime errors",
+      "status": "PASS",
+      "notes": "main text length 173 chars",
+      "evidence": ""
+    },
+    {
+      "id": "RT-007",
+      "module": "Routes",
+      "desc": "Route /pharmacy renders with heading and active nav",
+      "expected": "h2 \"Pharmacy\", active sidebar link \"Pharmacy\", no console/page/request errors",
+      "actual": "h2 \"Pharmacy\" rendered; \"Pharmacy\" active; 0 <img> elements checked; 0 runtime errors",
+      "status": "PASS",
+      "notes": "main text length 206 chars",
+      "evidence": ""
+    },
+    {
+      "id": "RT-008",
+      "module": "Routes",
+      "desc": "Route /laboratory renders with heading and active nav",
+      "expected": "h2 \"Laboratory\", active sidebar link \"Laboratory\", no console/page/request errors",
+      "actual": "h2 \"Laboratory\" rendered; \"Laboratory\" active; 0 <img> elements checked; 0 runtime errors",
+      "status": "PASS",
+      "notes": "main text length 217 chars",
+      "evidence": ""
+    },
+    {
+      "id": "RT-009",
+      "module": "Routes",
+      "desc": "Route /staff renders with heading and active nav",
+      "expected": "h2 \"Staff\", active sidebar link \"Staff\", no console/page/request errors",
+      "actual": "h2 \"Staff\" rendered; \"Staff\" active; 0 <img> elements checked; 0 runtime errors",
+      "status": "PASS",
+      "notes": "main text length 179 chars",
+      "evidence": ""
+    },
+    {
+      "id": "RT-010",
+      "module": "Routes",
+      "desc": "Route /inventory renders with heading and active nav",
+      "expected": "h2 \"Inventory\", active sidebar link \"Inventory\", no console/page/request errors",
+      "actual": "h2 \"Inventory\" rendered; \"Inventory\" active; 0 <img> elements checked; 0 runtime errors",
+      "status": "PASS",
+      "notes": "main text length 192 chars",
+      "evidence": ""
+    },
+    {
+      "id": "RT-011",
+      "module": "Routes",
+      "desc": "Route /expenses renders with heading and active nav",
+      "expected": "h2 \"Expenses\", active sidebar link \"Expenses\", no console/page/request errors",
+      "actual": "h2 \"Expenses\" rendered; \"Expenses\" active; 0 <img> elements checked; 0 runtime errors",
+      "status": "PASS",
+      "notes": "main text length 181 chars",
+      "evidence": ""
+    },
+    {
+      "id": "RT-012",
+      "module": "Routes",
+      "desc": "Route /auth renders with heading and active nav",
+      "expected": "h2 \"Demo Authentication\", active sidebar link \"Demo Auth\", no console/page/request errors",
+      "actual": "h2 \"Demo Authentication\" rendered; \"Demo Auth\" active; 0 <img> elements checked; 0 runtime errors",
+      "status": "PASS",
+      "notes": "main text length 195 chars",
+      "evidence": ""
+    },
+    {
+      "id": "RT-013",
+      "module": "Routes",
+      "desc": "Route /qa-checklist renders with heading and active nav",
+      "expected": "h2 \"Validation QA Checklist\", active sidebar link \"QA Checklist\", no console/page/request errors",
+      "actual": "h2 \"Validation QA Checklist\" rendered; \"QA Checklist\" active; 0 <img> elements checked; 0 runtime errors",
+      "status": "PASS",
+      "notes": "main text length 1201 chars",
+      "evidence": ""
+    },
+    {
+      "id": "NAV-001",
+      "module": "Navigation",
+      "desc": "Sidebar links have 13 items with icons and labels",
+      "expected": "13 navigation links in order, each with an icon and visible label",
+      "actual": "13 links: Dashboard, Patients, Doctors, Appointments, Prescriptions, Billing, Pharmacy, Laboratory, Staff, Inventory, Expenses, Demo Auth, QA Checklist",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "NAV-002",
+      "module": "Navigation",
+      "desc": "Clicking sidebar links navigates without reload and updates active state",
+      "expected": "URL changes; active class moves; exactly one active link",
+      "actual": "Clicked Pharmacy -> URL http://localhost:5173/pharmacy, heading \"Pharmacy\", 1 active link",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "NAV-003",
+      "module": "Navigation",
+      "desc": "Unknown route redirects to dashboard (no blank screen)",
+      "expected": "Unknown path redirects to \"/\" and Dashboard renders",
+      "actual": "Redirected to http://localhost:5173/; Dashboard heading rendered",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "NAV-004",
+      "module": "Navigation",
+      "desc": "Browser back and forward navigation works",
+      "expected": "Back returns to previous route; forward returns again",
+      "actual": "Back -> /patients, Forward -> /inventory",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "NAV-005",
+      "module": "Navigation",
+      "desc": "Document title is meaningful (not the Vite template \"hjk\")",
+      "expected": "Title contains \"Arogya ERP\"",
+      "actual": "Assertion failed: document title is \"hjk\"",
+      "status": "FAIL",
+      "notes": "document title is \"hjk\"",
+      "evidence": ""
+    },
+    {
+      "id": "NAV-006",
+      "module": "Navigation",
+      "desc": "Language selector persists selected language after reload",
+      "expected": "Selecting Bengali stores language and survives reload",
+      "actual": "bn persisted in clinic_erp_lang and select value after reload",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "NAV-007",
+      "module": "Navigation",
+      "desc": "Reset Demo Data restores seed dataset",
+      "expected": "After adding a patient, reset removes it and restores 2 seed patients",
+      "actual": "Assertion failed: test patient not added before reset",
+      "status": "FAIL",
+      "notes": "test patient not added before reset",
+      "evidence": ""
+    },
+    {
+      "id": "NAV-008",
+      "module": "Navigation",
+      "desc": "Collapsible sidebar on desktop",
+      "expected": "Feature available as described in the QA scope",
+      "actual": "Feature not implemented in the current build",
+      "status": "NOT TESTED",
+      "notes": "No collapse control exists; sidebar is fixed-open on desktop and a slide-over on mobile.",
+      "evidence": ""
+    },
+    {
+      "id": "NAV-009",
+      "module": "Navigation",
+      "desc": "Top navigation profile dropdown",
+      "expected": "Feature available as described in the QA scope",
+      "actual": "Feature not implemented in the current build",
+      "status": "NOT TESTED",
+      "notes": "No profile dropdown exists; the demo user email is displayed as static header text.",
+      "evidence": ""
+    },
+    {
+      "id": "NAV-010",
+      "module": "Navigation",
+      "desc": "Notification dropdown",
+      "expected": "Feature available as described in the QA scope",
+      "actual": "Feature not implemented in the current build",
+      "status": "NOT TESTED",
+      "notes": "No notification centre exists in the header or sidebar.",
+      "evidence": ""
+    },
+    {
+      "id": "NAV-011",
+      "module": "Navigation",
+      "desc": "Global search",
+      "expected": "Feature available as described in the QA scope",
+      "actual": "Feature not implemented in the current build",
+      "status": "NOT TESTED",
+      "notes": "No global search; each module has its own table search input.",
+      "evidence": ""
+    },
+    {
+      "id": "NAV-012",
+      "module": "Navigation",
+      "desc": "Breadcrumbs and dedicated back navigation",
+      "expected": "Feature available as described in the QA scope",
+      "actual": "Feature not implemented in the current build",
+      "status": "NOT TESTED",
+      "notes": "No breadcrumbs or back button; only browser back and sidebar links are available.",
+      "evidence": ""
+    },
+    {
+      "id": "NAV-013",
+      "module": "Navigation",
+      "desc": "Departments module route",
+      "expected": "Feature available as described in the QA scope",
+      "actual": "Feature not implemented in the current build",
+      "status": "NOT TESTED",
+      "notes": "No /departments route; departments exist only as dropdown options.",
+      "evidence": ""
+    },
+    {
+      "id": "NAV-014",
+      "module": "Navigation",
+      "desc": "Reports module route",
+      "expected": "Feature available as described in the QA scope",
+      "actual": "Feature not implemented in the current build",
+      "status": "NOT TESTED",
+      "notes": "No /reports route or reporting screens exist.",
+      "evidence": ""
+    },
+    {
+      "id": "NAV-015",
+      "module": "Navigation",
+      "desc": "Notifications module route",
+      "expected": "Feature available as described in the QA scope",
+      "actual": "Feature not implemented in the current build",
+      "status": "NOT TESTED",
+      "notes": "No /notifications route exists.",
+      "evidence": ""
+    },
+    {
+      "id": "NAV-016",
+      "module": "Navigation",
+      "desc": "Settings module route",
+      "expected": "Feature available as described in the QA scope",
+      "actual": "Feature not implemented in the current build",
+      "status": "NOT TESTED",
+      "notes": "No /settings route exists.",
+      "evidence": ""
+    },
+    {
+      "id": "DASH-001",
+      "module": "Dashboard",
+      "desc": "Dashboard loads successfully",
+      "expected": "Heading \"Clinic Overview\" with subtitle",
+      "actual": "Heading and subtitle rendered (\"Golden Ratio (φ = 1.618) balanced analytics & operational summary\")",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "DASH-002",
+      "module": "Dashboard",
+      "desc": "KPI cards display values consistent with seed data",
+      "expected": "Total Patients 2, Active Doctors 2, Appointments 1, Collected Revenue ₹1,470",
+      "actual": "Total Patients2 | Active Doctors2 | Appointments1 | Collected Revenue₹1,470",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "DASH-003",
+      "module": "Dashboard",
+      "desc": "Revenue vs Expenses area chart renders",
+      "expected": "Recharts area chart with axes, grid and multiple series paths",
+      "actual": "Area chart rendered with 2 series paths and 6 month ticks (data is static REVENUE_TREND, not derived from stored invoices)",
+      "status": "PASS",
+      "notes": "Chart series are hard-coded constants in Dashboard.jsx",
+      "evidence": ""
+    },
+    {
+      "id": "DASH-004",
+      "module": "Dashboard",
+      "desc": "Operations Mix bar chart renders department/module counts",
+      "expected": "Bar chart shows Pharmacy 1, Lab Tests 1, Staff 1, Inventory 1",
+      "actual": "Bar chart rendered with 4 bars (Pharmacy 1, Lab Tests 1, Staff 1, Inventory 1 from stored data)",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "DASH-005",
+      "module": "Dashboard",
+      "desc": "Appointment statistics render",
+      "expected": "Appointment statistics widget",
+      "actual": "Only the Appointments count KPI is present; no dedicated statistics widget",
+      "status": "NOT TESTED",
+      "notes": "Feature not implemented beyond KPI count",
+      "evidence": ""
+    },
+    {
+      "id": "DASH-006",
+      "module": "Dashboard",
+      "desc": "Recent patients list displays",
+      "expected": "Recent patients panel",
+      "actual": "No recent patients panel exists on the dashboard",
+      "status": "NOT TESTED",
+      "notes": "Feature not implemented",
+      "evidence": ""
+    },
+    {
+      "id": "DASH-007",
+      "module": "Dashboard",
+      "desc": "Recent transactions list displays",
+      "expected": "Recent transactions panel",
+      "actual": "No recent transactions panel exists on the dashboard",
+      "status": "NOT TESTED",
+      "notes": "Feature not implemented",
+      "evidence": ""
+    },
+    {
+      "id": "DASH-008",
+      "module": "Dashboard",
+      "desc": "Doctor availability panel displays",
+      "expected": "Doctor availability widget",
+      "actual": "Doctor availability is only shown in the Doctors table, not on the dashboard",
+      "status": "NOT TESTED",
+      "notes": "Feature not implemented on dashboard",
+      "evidence": ""
+    },
+    {
+      "id": "DASH-009",
+      "module": "Dashboard",
+      "desc": "Dashboard is responsive at mobile width",
+      "expected": "No horizontal overflow at 390x844; KPI cards stack in one column",
+      "actual": "scrollWidth 390 <= innerWidth 390; 4 KPI cards stacked at x=16",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "DASH-010",
+      "module": "Dashboard",
+      "desc": "Chart tooltips show on hover",
+      "expected": "Hovering the revenue chart shows a tooltip with month and values",
+      "actual": "Tooltip text: \"Octexpenses : 74000revenue : 189000\"",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "DASH-011",
+      "module": "Dashboard",
+      "desc": "No NaN, undefined or null values in dashboard output",
+      "expected": "Body text contains no NaN/undefined/null",
+      "actual": "No NaN/undefined/null tokens in dashboard text",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "DASH-012",
+      "module": "Dashboard",
+      "desc": "Dashboard renders with empty stored data",
+      "expected": "All KPI counts are 0, revenue ₹0, charts still render, no NaN/undefined",
+      "actual": "Zero KPIs rendered; charts still render static trend; no NaN/undefined. Dataset restored afterwards.",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "PAT-001",
+      "module": "Patients",
+      "desc": "Patient list loads with seed records",
+      "expected": "Heading \"Patients\" and 2 seed rows (PAT-1001, PAT-1002)",
+      "actual": "2 rows: PAT-1001Aarav Chatterjee9830011223B+Male | PAT-1002প্রিয়া সেন9874512345O+Female",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "PAT-002",
+      "module": "Patients",
+      "desc": "Add patient modal opens with all fields",
+      "expected": "Modal \"New Patient\" with 10 labelled fields and Cancel/Register buttons",
+      "actual": "Modal \"New Patient\" opened with 10 named fields",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "PAT-003",
+      "module": "Patients",
+      "desc": "Empty submission is blocked with required errors and focus management",
+      "expected": "8 required-field errors; modal stays open; focus moves to first invalid field (name)",
+      "actual": "8 required alerts shown; modal open; focus on \"name\"",
+      "status": "PASS",
+      "notes": "Fields validated: name, email, phone, dob, gender, bloodGroup, emergencyContact, address",
+      "evidence": ""
+    },
+    {
+      "id": "PAT-004",
+      "module": "Patients",
+      "desc": "Invalid email is rejected",
+      "expected": "\"bad-email\" shows \"Please enter a valid email address.\"",
+      "actual": "\"Please enter a valid email address.\" shown; modal remained open",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "PAT-005",
+      "module": "Patients",
+      "desc": "Invalid Indian mobile number is rejected",
+      "expected": "\"12345\" shows the 10-digit phone error",
+      "actual": "\"Phone number must contain 10 valid digits.\" shown; modal remained open",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "PAT-006",
+      "module": "Patients",
+      "desc": "Invalid date of birth (age > 120) is rejected",
+      "expected": "\"1850-01-01\" shows age range error",
+      "actual": "\"Age must be between 0 and 120 years.\" shown; modal remained open",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "PAT-007",
+      "module": "Patients",
+      "desc": "Future date of birth is rejected",
+      "expected": "\"2030-01-01\" shows future-date error",
+      "actual": "\"Date cannot be in the future.\" shown; modal remained open",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "PAT-008",
+      "module": "Patients",
+      "desc": "Invalid PIN code is rejected",
+      "expected": "\"012345\" shows 6-digit Indian PIN error",
+      "actual": "\"Please enter a valid 6-digit Indian PIN code.\" shown; modal remained open",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "PAT-009",
+      "module": "Patients",
+      "desc": "Blood group dropdown offers only supported values",
+      "expected": "Placeholder + exactly 8 supported blood groups; unsupported value rejected by schema (unit test U-PAT-02)",
+      "actual": "8 supported blood groups offered; invalid value rejection verified in U-PAT-02",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "PAT-010",
+      "module": "Patients",
+      "desc": "Valid patient registration works",
+      "expected": "Toast \"Record saved successfully!\", modal closes, new row listed",
+      "actual": "Toast \"Record saved successfully!\"; row added first: PAT-27341QA Test Patient9876500001B+Male",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "PAT-011",
+      "module": "Patients",
+      "desc": "Patient ID generated with PAT- prefix and 5 digits",
+      "expected": "ID matches /^PAT-\\d{5}$/ and is not duplicated",
+      "actual": "Assertion failed: generated ID \"PAT-27341QA\" does not match PAT-#####",
+      "status": "FAIL",
+      "notes": "generated ID \"PAT-27341QA\" does not match PAT-#####",
+      "evidence": ""
+    },
+    {
+      "id": "PAT-012",
+      "module": "Patients",
+      "desc": "Patient search works and shows empty state",
+      "expected": "Search matches name; non-matching query shows \"No matching records found.\"",
+      "actual": "Name search returned 1 row; non-matching search showed empty-state message",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "PAT-013",
+      "module": "Patients",
+      "desc": "Patient filtering (gender/blood group/date) works",
+      "expected": "Filter controls for patient list",
+      "actual": "Only free-text search exists; no filter controls are implemented",
+      "status": "NOT TESTED",
+      "notes": "Feature not implemented",
+      "evidence": ""
+    },
+    {
+      "id": "PAT-014",
+      "module": "Patients",
+      "desc": "Patient profile view opens",
+      "expected": "Patient profile page/modal with demographics and history",
+      "actual": "List rows have Edit/Delete only; no profile view exists",
+      "status": "NOT TESTED",
+      "notes": "Feature not implemented",
+      "evidence": ""
+    },
+    {
+      "id": "PAT-015",
+      "module": "Patients",
+      "desc": "Patient editing works",
+      "expected": "Edit modal prefilled; saving updates name and phone in the row",
+      "actual": "Toast \"Record updated successfully!\"; row now \"PAT-27341QA Test Patient Updated9876500002B+Male\"",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "PAT-018",
+      "module": "Patients",
+      "desc": "Duplicate email and duplicate phone are rejected",
+      "expected": "Existing email -> duplicate error; existing phone -> duplicate error; clearing email error works on change",
+      "actual": "Assertion failed: Duplicate phone: expected phone error matching /already exists/i, got \"\" (all alerts: none)",
+      "status": "FAIL",
+      "notes": "Duplicate phone: expected phone error matching /already exists/i, got \"\" (all alerts: none)",
+      "evidence": ""
+    },
+    {
+      "id": "PAT-019",
+      "module": "Patients",
+      "desc": "Patient data persists in localStorage after reload",
+      "expected": "Reloaded page still lists added patient; storage contains the record",
+      "actual": "Assertion failed: stored patient record not found after reload",
+      "status": "FAIL",
+      "notes": "stored patient record not found after reload",
+      "evidence": ""
+    },
+    {
+      "id": "PAT-020",
+      "module": "Patients",
+      "desc": "Special characters / script-like name are rejected",
+      "expected": "Name \"<script>alert(1)</script>\" shows name-format error",
+      "actual": "\"Name must be 2–100 characters (English, Bengali, or Hindi letters, spaces, hyphens, apostrophes only).\" shown; modal remained open",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "PAT-021",
+      "module": "Patients",
+      "desc": "Bengali script name is accepted and rendered correctly",
+      "expected": "Editing name to \"রাহুল দাস\" saves and renders in the table",
+      "actual": "Assertion failed: locator.click: Timeout 6000ms exceeded.",
+      "status": "FAIL",
+      "notes": "locator.click: Timeout 6000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('tbody tr').filter({ hasText: 'QA Test Patient Updated' }).first().locator('button[aria-label=\"Edit\"]')\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" aria-label=\"Edit\" class=\"rounded-md p-1.5 text-slate-500 hover:bg-sky-50 hover:text-sky-600\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div class=\"fixed inset-0 bg-slate-900/50 backdrop-blur-xs\"></div> from <div class=\"fixed inset-0 z-50 flex items-center justify-center p-4\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div class=\"fixed inset-0 bg-slate-900/50 backdrop-blur-xs\"></div> from <div class=\"fixed inset-0 z-50 flex items-center justify-center p-4\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    11 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <div class=\"fixed inset-0 bg-slate-900/50 backdrop-blur-xs\"></div> from <div class=\"fixed inset-0 z-50 flex items-center justify-center p-4\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n",
+      "evidence": ""
+    },
+    {
+      "id": "PAT-016",
+      "module": "Patients",
+      "desc": "Patient deletion works",
+      "expected": "Deleting the QA patient removes the row and shows delete toast",
+      "actual": "Assertion failed: locator.click: Timeout 6000ms exceeded.",
+      "status": "FAIL",
+      "notes": "locator.click: Timeout 6000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('tbody tr').filter({ hasText: '9876500002' }).first().locator('button[aria-label=\"Delete\"]')\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" aria-label=\"Delete\" class=\"rounded-md p-1.5 text-slate-500 hover:bg-red-50 hover:text-red-600\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div class=\"fixed inset-0 bg-slate-900/50 backdrop-blur-xs\"></div> from <div class=\"fixed inset-0 z-50 flex items-center justify-center p-4\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div class=\"fixed inset-0 bg-slate-900/50 backdrop-blur-xs\"></div> from <div class=\"fixed inset-0 z-50 flex items-center justify-center p-4\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    11 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <div class=\"fixed inset-0 bg-slate-900/50 backdrop-blur-xs\"></div> from <div class=\"fixed inset-0 z-50 flex items-center justify-center p-4\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n",
+      "evidence": ""
+    },
+    {
+      "id": "PAT-017",
+      "module": "Patients",
+      "desc": "Patient medical history / visit history displays",
+      "expected": "Patient history view",
+      "actual": "No patient history or visits module exists; medicalHistory is only an editable textarea field",
+      "status": "NOT TESTED",
+      "notes": "Feature not implemented",
+      "evidence": ""
+    },
+    {
+      "id": "APT-001",
+      "module": "Appointments",
+      "desc": "Appointment page loads with seed record",
+      "expected": "Heading \"Appointments\" and seed row APT-3001 (2026-12-28, 10:00 - 10:30, Scheduled)",
+      "actual": "APT-3001PAT-1001DOC-20012026-12-2810:00 - 10:30Scheduled",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "APT-002",
+      "module": "Appointments",
+      "desc": "Valid appointment booking works",
+      "expected": "Toast, modal closes, new APT- row with 11:00 - 11:30 and Scheduled",
+      "actual": "Toast \"Record saved successfully!\"; row \"APT-48029PAT-1001DOC-20012027-01-0511:00 - 11:30Scheduled\"",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "APT-003",
+      "module": "Appointments",
+      "desc": "Empty appointment submission is rejected",
+      "expected": "4 required errors (patient, doctor, department, date); defaults keep time/type/status valid",
+      "actual": "4 required errors: This field is required. / This field is required. / This field is required. / This field is required.",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "APT-004",
+      "module": "Appointments",
+      "desc": "Missing patient is rejected",
+      "expected": "patientId required error",
+      "actual": "\"This field is required.\" shown; modal remained open",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "APT-005",
+      "module": "Appointments",
+      "desc": "Missing doctor is rejected",
+      "expected": "doctorId required error",
+      "actual": "\"This field is required.\" shown; modal remained open",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "APT-006",
+      "module": "Appointments",
+      "desc": "Past appointment date is rejected for a Scheduled appointment",
+      "expected": "2020-01-01 shows \"Date cannot be in the past.\"",
+      "actual": "\"Date cannot be in the past.\" shown; modal remained open",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "APT-007",
+      "module": "Appointments",
+      "desc": "Invalid time range (end equals start) is rejected",
+      "expected": "start 11:00 / end 11:00 shows end-time error",
+      "actual": "\"End time must be after start time.\" shown; modal remained open",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "APT-008",
+      "module": "Appointments",
+      "desc": "Past-dated appointment is accepted when status is Completed (business rule)",
+      "expected": "Past date + Completed submits successfully; row shows 2020-01-01 and Completed",
+      "actual": "Accepted with status Completed (toast \"Record saved successfully!\"); row verified then deleted",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "APT-009",
+      "module": "Appointments",
+      "desc": "End time before start time is rejected",
+      "expected": "start 11:00 / end 10:30 shows end-time error",
+      "actual": "\"End time must be after start time.\" shown; modal remained open",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "APT-010",
+      "module": "Appointments",
+      "desc": "Appointment status changes correctly",
+      "expected": "Editing 2027-01-05 appointment to Completed updates the row",
+      "actual": "Assertion failed: locator.click: Timeout 6000ms exceeded.",
+      "status": "FAIL",
+      "notes": "locator.click: Timeout 6000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('tbody tr').filter({ hasText: '2027-01-05' }).first().locator('button[aria-label=\"Edit\"]')\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" aria-label=\"Edit\" class=\"rounded-md p-1.5 text-slate-500 hover:bg-sky-50 hover:text-sky-600\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div class=\"fixed inset-0 bg-slate-900/50 backdrop-blur-xs\"></div> from <div class=\"fixed inset-0 z-50 flex items-center justify-center p-4\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div class=\"fixed inset-0 bg-slate-900/50 backdrop-blur-xs\"></div> from <div class=\"fixed inset-0 z-50 flex items-center justify-center p-4\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    11 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <div class=\"fixed inset-0 bg-slate-900/50 backdrop-blur-xs\"></div> from <div class=\"fixed inset-0 z-50 flex items-center justify-center p-4\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n",
+      "evidence": ""
+    },
+    {
+      "id": "APT-011",
+      "module": "Appointments",
+      "desc": "Rescheduling an appointment works",
+      "expected": "Date changed to 2027-02-01, time to 12:00 - 12:30, status Rescheduled; row reflects changes",
+      "actual": "Assertion failed: locator.click: Timeout 6000ms exceeded.",
+      "status": "FAIL",
+      "notes": "locator.click: Timeout 6000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('tbody tr').filter({ hasText: '2027-01-05' }).first().locator('button[aria-label=\"Edit\"]')\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" aria-label=\"Edit\" class=\"rounded-md p-1.5 text-slate-500 hover:bg-sky-50 hover:text-sky-600\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div class=\"fixed inset-0 bg-slate-900/50 backdrop-blur-xs\"></div> from <div class=\"fixed inset-0 z-50 flex items-center justify-center p-4\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div class=\"fixed inset-0 bg-slate-900/50 backdrop-blur-xs\"></div> from <div class=\"fixed inset-0 z-50 flex items-center justify-center p-4\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    11 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <div class=\"fixed inset-0 bg-slate-900/50 backdrop-blur-xs\"></div> from <div class=\"fixed inset-0 z-50 flex items-center justify-center p-4\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n",
+      "evidence": ""
+    },
+    {
+      "id": "APT-012",
+      "module": "Appointments",
+      "desc": "Appointment cancellation works",
+      "expected": "Status changed to Cancelled on the rescheduled appointment",
+      "actual": "Assertion failed: row containing \"2027-02-01\" not found",
+      "status": "FAIL",
+      "notes": "row containing \"2027-02-01\" not found",
+      "evidence": ""
+    },
+    {
+      "id": "APT-015",
+      "module": "Appointments",
+      "desc": "Appointment search works",
+      "expected": "Search \"Cancelled\" returns the cancelled row; search \"Cardiology\" returns both Cardiology rows; clear resets",
+      "actual": "Assertion failed: wrong row for Cancelled search",
+      "status": "FAIL",
+      "notes": "wrong row for Cancelled search",
+      "evidence": ""
+    },
+    {
+      "id": "APT-016",
+      "module": "Appointments",
+      "desc": "Appointment deletion works",
+      "expected": "Deleting the QA appointment removes it; count returns to 1",
+      "actual": "Assertion failed: row containing \"2027-02-01\" not found",
+      "status": "FAIL",
+      "notes": "row containing \"2027-02-01\" not found",
+      "evidence": ""
+    },
+    {
+      "id": "APT-013",
+      "module": "Appointments",
+      "desc": "Appointment calendar views (month/week/day) work",
+      "expected": "Calendar UI with multiple views",
+      "actual": "No calendar UI exists; appointments are shown only as a CRUD table",
+      "status": "NOT TESTED",
+      "notes": "Feature not implemented",
+      "evidence": ""
+    },
+    {
+      "id": "APT-014",
+      "module": "Appointments",
+      "desc": "Appointment details view opens",
+      "expected": "Read-only appointment detail view",
+      "actual": "Only Edit modal is available; no read-only detail view",
+      "status": "NOT TESTED",
+      "notes": "Feature not implemented",
+      "evidence": ""
+    },
+    {
+      "id": "PRES-001",
+      "module": "Prescriptions",
+      "desc": "Valid prescription creation works",
+      "expected": "Toast, modal closes, RX- row with medicine/dosage/frequency listed",
+      "actual": "Toast \"Record saved successfully!\"; row \"RX-72056PAT-1001Paracetamol 500mg500mgTwice daily\"",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "PRES-002",
+      "module": "Prescriptions",
+      "desc": "Patient selection is required",
+      "expected": "patientId required error blocks creation",
+      "actual": "\"This field is required.\" shown; modal remained open",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "PRES-003",
+      "module": "Prescriptions",
+      "desc": "Doctor selection is required",
+      "expected": "doctorId required error blocks creation",
+      "actual": "\"This field is required.\" shown; modal remained open",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "PRES-004",
+      "module": "Prescriptions",
+      "desc": "Diagnosis validation: minimum length",
+      "expected": "Diagnosis \"ab\" shows \"Must be at least 3 characters.\"",
+      "actual": "\"Must be at least 3 characters.\" shown; modal remained open",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "PRES-005",
+      "module": "Prescriptions",
+      "desc": "Medicine name is required",
+      "expected": "Empty medicineName shows required error",
+      "actual": "\"This field is required.\" shown; modal remained open",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "PRES-006",
+      "module": "Prescriptions",
+      "desc": "Dosage is required",
+      "expected": "Empty dosage shows required error",
+      "actual": "\"This field is required.\" shown; modal remained open",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "PRES-007",
+      "module": "Prescriptions",
+      "desc": "Frequency is required",
+      "expected": "Empty frequency shows required error",
+      "actual": "\"This field is required.\" shown; modal remained open",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "PRES-008",
+      "module": "Prescriptions",
+      "desc": "Duration validation: min 1, max 365, integer only",
+      "expected": "0 -> min error; 2.5 -> precision error; 366 -> max error",
+      "actual": "0 -> min error; 2.5 -> \"\"Maximum 0 decimal places allowed.\" shown; modal remained open\"; 366 -> \"\"Value must not exceed 365.\" shown; modal remained open\"",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "PRES-009",
+      "module": "Prescriptions",
+      "desc": "Follow-up date validation rejects past dates",
+      "expected": "2020-01-01 shows \"Date cannot be in the past.\"",
+      "actual": "\"Date cannot be in the past.\" shown; modal remained open",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "PRES-012",
+      "module": "Prescriptions",
+      "desc": "Prescription history lists seed and newly created prescriptions",
+      "expected": "Seed RX-4001 and created RX row both listed",
+      "actual": "2 rows: RX-72056PAT-1001Paracetamol 500mg500mgTwice d | RX-4001PAT-1001Amlodipine 5mg5mgOnce daily",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "PRES-013",
+      "module": "Prescriptions",
+      "desc": "Prescription editing works",
+      "expected": "Dosage changed to 650mg and saved",
+      "actual": "Assertion failed: locator.click: Timeout 6000ms exceeded.",
+      "status": "FAIL",
+      "notes": "locator.click: Timeout 6000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('tbody tr').filter({ hasText: 'Paracetamol 500mg' }).first().locator('button[aria-label=\"Edit\"]')\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" aria-label=\"Edit\" class=\"rounded-md p-1.5 text-slate-500 hover:bg-sky-50 hover:text-sky-600\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div class=\"fixed inset-0 bg-slate-900/50 backdrop-blur-xs\"></div> from <div class=\"fixed inset-0 z-50 flex items-center justify-center p-4\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div class=\"fixed inset-0 bg-slate-900/50 backdrop-blur-xs\"></div> from <div class=\"fixed inset-0 z-50 flex items-center justify-center p-4\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    11 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <div class=\"fixed inset-0 bg-slate-900/50 backdrop-blur-xs\"></div> from <div class=\"fixed inset-0 z-50 flex items-center justify-center p-4\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n",
+      "evidence": ""
+    },
+    {
+      "id": "PRES-014",
+      "module": "Prescriptions",
+      "desc": "Prescription deletion works",
+      "expected": "QA prescription removed; seed row remains",
+      "actual": "Assertion failed: locator.click: Timeout 6000ms exceeded.",
+      "status": "FAIL",
+      "notes": "locator.click: Timeout 6000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('tbody tr').filter({ hasText: 'Paracetamol 500mg' }).first().locator('button[aria-label=\"Delete\"]')\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" aria-label=\"Delete\" class=\"rounded-md p-1.5 text-slate-500 hover:bg-red-50 hover:text-red-600\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div class=\"fixed inset-0 bg-slate-900/50 backdrop-blur-xs\"></div> from <div class=\"fixed inset-0 z-50 flex items-center justify-center p-4\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div class=\"fixed inset-0 bg-slate-900/50 backdrop-blur-xs\"></div> from <div class=\"fixed inset-0 z-50 flex items-center justify-center p-4\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    11 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <div class=\"fixed inset-0 bg-slate-900/50 backdrop-blur-xs\"></div> from <div class=\"fixed inset-0 z-50 flex items-center justify-center p-4\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n",
+      "evidence": ""
+    },
+    {
+      "id": "PRES-010",
+      "module": "Prescriptions",
+      "desc": "Prescription preview works",
+      "expected": "Read-only prescription preview",
+      "actual": "No prescription preview screen exists",
+      "status": "NOT TESTED",
+      "notes": "Feature not implemented",
+      "evidence": ""
+    },
+    {
+      "id": "PRES-011",
+      "module": "Prescriptions",
+      "desc": "Print preview works for prescriptions",
+      "expected": "Print layout for prescription",
+      "actual": "No print/PDF function exists for prescriptions",
+      "status": "NOT TESTED",
+      "notes": "Feature not implemented",
+      "evidence": ""
+    },
+    {
+      "id": "BILL-002",
+      "module": "Billing",
+      "desc": "Patient selection list is populated from patients",
+      "expected": "Placeholder + 2 patients; selecting one sets the value; totals panel visible",
+      "actual": "Options: Select an option... | Aarav Chatterjee (PAT-1001) | প্রিয়া সেন (PAT-1002); totals panel: \"Net Payable: ₹0.00 Due Amount: ₹0.00\"",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "BILL-003",
+      "module": "Billing",
+      "desc": "Invoice number is generated uniquely and sequentially",
+      "expected": "Generated invoice number equals next sequence INV-2026-002 (single existing seed invoice INV-2026-001)",
+      "actual": "Assertion failed: generated invoice number: expected \"INV-2026-002\", got \"INV-2026-720\"",
+      "status": "FAIL",
+      "notes": "generated invoice number: expected \"INV-2026-002\", got \"INV-2026-720\"",
+      "evidence": ""
+    },
+    {
+      "id": "BILL-004",
+      "module": "Billing",
+      "desc": "Negative consultation fee is rejected",
+      "expected": "-100 shows \"Amount cannot be negative.\"",
+      "actual": "\"Amount cannot be negative.\" shown; modal remained open",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "BILL-005",
+      "module": "Billing",
+      "desc": "Negative additional charge is rejected",
+      "expected": "-50 shows \"Amount cannot be negative.\"",
+      "actual": "\"Amount cannot be negative.\" shown; modal remained open",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "BILL-006",
+      "module": "Billing",
+      "desc": "Discount decimal precision is validated",
+      "expected": "Discount 10.123 shows \"Maximum 2 decimal places allowed.\"",
+      "actual": "\"Maximum 2 decimal places allowed.\" shown; modal remained open",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "BILL-007",
+      "module": "Billing",
+      "desc": "Discount cannot exceed the subtotal",
+      "expected": "Discount 1500 on subtotal 1000 shows \"Discount cannot exceed the total amount.\"",
+      "actual": "\"Discount cannot exceed the total amount.\" shown; modal remained open",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "BILL-008",
+      "module": "Billing",
+      "desc": "Tax and net payable calculations are correct",
+      "expected": "Fee 1000 + extra 200 - discount 100 + 5% tax = net 1155.00; paid 0 -> due 1155.00; paid 1155 -> due 0.00",
+      "actual": "Net ₹1155.00 (tax ₹55.00 on taxable ₹1100.00); due ₹1155.00 at paid 0, ₹0.00 at paid 1155",
+      "status": "PASS",
+      "notes": "Net Payable: ₹1155.00 Due Amount: ₹0.00",
+      "evidence": ""
+    },
+    {
+      "id": "BILL-009",
+      "module": "Billing",
+      "desc": "Paid amount cannot exceed the net payable amount",
+      "expected": "Paid 1200 against total 1155 shows \"Paid amount cannot exceed the net payable amount.\"",
+      "actual": "\"Paid amount cannot exceed the net payable amount.\" shown; modal remained open",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "BILL-010",
+      "module": "Billing",
+      "desc": "Due amount is calculated correctly for partial payment",
+      "expected": "Paid 1000 against total 1155 -> due ₹155.00 shown in totals panel",
+      "actual": "Totals panel: \"Net Payable: ₹1155.00 Due Amount: ₹155.00\"",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "BILL-011",
+      "module": "Billing",
+      "desc": "Payment method is required and whitelisted",
+      "expected": "No payment method -> required error; invalid method rejected by schema (unit test U-BILL-07)",
+      "actual": "\"This field is required.\" shown; modal remained open",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "BILL-012",
+      "module": "Billing",
+      "desc": "Payment status options are valid and stored correctly",
+      "expected": "Options are Paid/Partial/Pending; created invoice stores Partial",
+      "actual": "Options: Select an option... | Paid | Partial | Pending",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "BILL-001",
+      "module": "Billing",
+      "desc": "Valid invoice creation works with correct total",
+      "expected": "Toast, modal closes, INV- row with ₹1000 paid, UPI, Partial; totals 1155.00/155.00",
+      "actual": "Toast \"Record saved successfully!\"; row \"INV-QA-001PAT-1001₹1000UPIPartial\"",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "BILL-015",
+      "module": "Billing",
+      "desc": "Invoice history and search work",
+      "expected": "Seed INV-2026-001 and new INV-QA-001 listed; search finds each",
+      "actual": "Both invoices listed; search by invoice number returns exactly one row each",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "BILL-017",
+      "module": "Billing",
+      "desc": "Duplicate invoice number is rejected",
+      "expected": "Using existing seed invoice number INV-2026-001 shows duplicate error",
+      "actual": "\"This record already exists.\" shown; modal remained open",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "BILL-016",
+      "module": "Billing",
+      "desc": "Invoice editing works with unchanged invoice number",
+      "expected": "Edit INV-QA-001: paid 1155, status Paid; self-duplicate check does not block; row updated",
+      "actual": "Assertion failed: Form did not submit. Alerts: This record already exists.",
+      "status": "FAIL",
+      "notes": "Form did not submit. Alerts: This record already exists.",
+      "evidence": ""
+    },
+    {
+      "id": "BILL-018",
+      "module": "Billing",
+      "desc": "Invoice deletion works",
+      "expected": "QA invoice removed; seed invoice remains",
+      "actual": "Assertion failed: locator.click: Timeout 6000ms exceeded.",
+      "status": "FAIL",
+      "notes": "locator.click: Timeout 6000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('tbody tr').filter({ hasText: 'INV-QA-001' }).first().locator('button[aria-label=\"Delete\"]')\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" aria-label=\"Delete\" class=\"rounded-md p-1.5 text-slate-500 hover:bg-red-50 hover:text-red-600\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div class=\"fixed inset-0 bg-slate-900/50 backdrop-blur-xs\"></div> from <div class=\"fixed inset-0 z-50 flex items-center justify-center p-4\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div class=\"fixed inset-0 bg-slate-900/50 backdrop-blur-xs\"></div> from <div class=\"fixed inset-0 z-50 flex items-center justify-center p-4\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    11 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <div class=\"fixed inset-0 bg-slate-900/50 backdrop-blur-xs\"></div> from <div class=\"fixed inset-0 z-50 flex items-center justify-center p-4\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n",
+      "evidence": ""
+    },
+    {
+      "id": "BILL-013",
+      "module": "Billing",
+      "desc": "Invoice preview renders",
+      "expected": "Invoice preview screen",
+      "actual": "No invoice preview screen exists",
+      "status": "NOT TESTED",
+      "notes": "Feature not implemented",
+      "evidence": ""
+    },
+    {
+      "id": "BILL-014",
+      "module": "Billing",
+      "desc": "Print invoice works",
+      "expected": "Printable invoice layout",
+      "actual": "No print function exists for invoices",
+      "status": "NOT TESTED",
+      "notes": "Feature not implemented",
+      "evidence": ""
+    },
+    {
+      "id": "PHM-004",
+      "module": "Pharmacy",
+      "desc": "Required-field validation on medicine form",
+      "expected": "Empty submit shows 7 required errors; modal stays open",
+      "actual": "Assertion failed: expected \"New Medicine\", got \"New Pharmac\"",
+      "status": "FAIL",
+      "notes": "expected \"New Medicine\", got \"New Pharmac\"",
+      "evidence": ""
+    },
+    {
+      "id": "PHM-005",
+      "module": "Pharmacy",
+      "desc": "Stock quantity rejects negatives and decimals",
+      "expected": "-5 -> negative error; 2.5 -> decimal precision error",
+      "actual": "-5 -> \"\"Amount cannot be negative.\" shown; modal remained open\"; 2.5 -> \"\"Maximum 0 decimal places allowed.\" shown; modal remained open\"",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "PHM-006",
+      "module": "Pharmacy",
+      "desc": "Purchase price rejects negative values",
+      "expected": "-1 shows negative amount error",
+      "actual": "\"Amount cannot be negative.\" shown; modal remained open",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "PHM-007",
+      "module": "Pharmacy",
+      "desc": "Selling price below purchase price is rejected",
+      "expected": "purchase 50 / selling 40 shows \"Selling price should not be less than purchase price.\"",
+      "actual": "\"Selling price should not be less than purchase price.\" shown; modal remained open",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "PHM-008",
+      "module": "Pharmacy",
+      "desc": "Expired / past expiry date is rejected",
+      "expected": "Expiry 2020-01-01 shows past-date error",
+      "actual": "\"Date cannot be in the past.\" shown; modal remained open",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "PHM-001",
+      "module": "Pharmacy",
+      "desc": "Valid medicine creation works",
+      "expected": "Toast, row added with MED- id and entered values",
+      "actual": "Assertion failed: new medicine row mismatch: QA Cetirizine 10mgAntihistamineQA-BATCH-01100₹302028-12-31",
+      "status": "FAIL",
+      "notes": "new medicine row mismatch: QA Cetirizine 10mgAntihistamineQA-BATCH-01100₹302028-12-31",
+      "evidence": ""
+    },
+    {
+      "id": "PHM-011",
+      "module": "Pharmacy",
+      "desc": "Duplicate batch number is rejected",
+      "expected": "Existing batch QA-BATCH-01 with unique name shows duplicate error",
+      "actual": "\"This record already exists.\" shown; modal remained open",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "PHM-012",
+      "module": "Pharmacy",
+      "desc": "Medicine search works",
+      "expected": "Search \"Cetirizine\" returns 1 row; clearing restores 2 rows",
+      "actual": "Search \"Cetirizine\" -> 1 row; cleared -> 2 rows",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "PHM-002",
+      "module": "Pharmacy",
+      "desc": "Medicine editing works",
+      "expected": "Stock changed to 120 and selling price to 35; row updated",
+      "actual": "Assertion failed: expected \"Edit Medicine\", got \"Edit Pharmac\"",
+      "status": "FAIL",
+      "notes": "expected \"Edit Medicine\", got \"Edit Pharmac\"",
+      "evidence": ""
+    },
+    {
+      "id": "PHM-003",
+      "module": "Pharmacy",
+      "desc": "Medicine deletion works",
+      "expected": "QA medicine removed; seed medicine remains",
+      "actual": "Assertion failed: locator.click: Timeout 6000ms exceeded.",
+      "status": "FAIL",
+      "notes": "locator.click: Timeout 6000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('tbody tr').filter({ hasText: 'QA Cetirizine 10mg' }).first().locator('button[aria-label=\"Delete\"]')\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" aria-label=\"Delete\" class=\"rounded-md p-1.5 text-slate-500 hover:bg-red-50 hover:text-red-600\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div class=\"fixed inset-0 bg-slate-900/50 backdrop-blur-xs\"></div> from <div class=\"fixed inset-0 z-50 flex items-center justify-center p-4\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div class=\"fixed inset-0 bg-slate-900/50 backdrop-blur-xs\"></div> from <div class=\"fixed inset-0 z-50 flex items-center justify-center p-4\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    11 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <div class=\"fixed inset-0 bg-slate-900/50 backdrop-blur-xs\"></div> from <div class=\"fixed inset-0 z-50 flex items-center justify-center p-4\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n",
+      "evidence": ""
+    },
+    {
+      "id": "PHM-009",
+      "module": "Pharmacy",
+      "desc": "Low-stock alerts display",
+      "expected": "Low-stock highlighting or alerts",
+      "actual": "No low-stock threshold or alert UI exists; seed stock 450 is shown as plain text",
+      "status": "NOT TESTED",
+      "notes": "Feature not implemented",
+      "evidence": ""
+    },
+    {
+      "id": "PHM-010",
+      "module": "Pharmacy",
+      "desc": "Expired medicine alerts display",
+      "expected": "Expired medicine warning",
+      "actual": "No expired-medicine alert or status badge exists; expiry is plain text",
+      "status": "NOT TESTED",
+      "notes": "Feature not implemented",
+      "evidence": ""
+    },
+    {
+      "id": "LAB-004",
+      "module": "Laboratory",
+      "desc": "Required-field validation on lab test form",
+      "expected": "Empty submit shows 4 required errors; modal stays open",
+      "actual": "4 required errors (testName, testCategory, patientId, testPrice)",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "LAB-005",
+      "module": "Laboratory",
+      "desc": "Test price rejects negatives and >2 decimals",
+      "expected": "-10 -> negative error; 10.999 -> precision error",
+      "actual": "-10 -> \"\"Amount cannot be negative.\" shown; modal remained open\"; 10.999 -> \"\"Maximum 2 decimal places allowed.\" shown; modal remained open\"",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "LAB-001",
+      "module": "Laboratory",
+      "desc": "Valid lab test creation works",
+      "expected": "Toast, row added with LAB- id and entered values",
+      "actual": "Toast \"Record saved successfully!\"; row \"LAB-31679QA Lipid ProfileBiochemistry₹600CollectedPending\"",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "LAB-006",
+      "module": "Laboratory",
+      "desc": "Sample and result status options are valid and changeable",
+      "expected": "4 sample statuses and 4 result statuses offered; options match whitelist",
+      "actual": "Sample: Collected, Pending, In Lab, Rejected; Result: Pending, In Progress, Completed, Verified",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "LAB-002",
+      "module": "Laboratory",
+      "desc": "Lab test editing works",
+      "expected": "Statuses changed to In Lab / In Progress and price to 650; row updated",
+      "actual": "Assertion failed: expected \"Edit Lab Test\", got \"Edit Laborator\"",
+      "status": "FAIL",
+      "notes": "expected \"Edit Lab Test\", got \"Edit Laborator\"",
+      "evidence": ""
+    },
+    {
+      "id": "LAB-003",
+      "module": "Laboratory",
+      "desc": "Lab test deletion works",
+      "expected": "QA test removed; seed CBC test remains",
+      "actual": "Assertion failed: locator.click: Timeout 6000ms exceeded.",
+      "status": "FAIL",
+      "notes": "locator.click: Timeout 6000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('tbody tr').filter({ hasText: 'QA Lipid Profile' }).first().locator('button[aria-label=\"Delete\"]')\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" aria-label=\"Delete\" class=\"rounded-md p-1.5 text-slate-500 hover:bg-red-50 hover:text-red-600\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div class=\"fixed inset-0 bg-slate-900/50 backdrop-blur-xs\"></div> from <div class=\"fixed inset-0 z-50 flex items-center justify-center p-4\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div class=\"fixed inset-0 bg-slate-900/50 backdrop-blur-xs\"></div> from <div class=\"fixed inset-0 z-50 flex items-center justify-center p-4\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    11 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <div class=\"fixed inset-0 bg-slate-900/50 backdrop-blur-xs\"></div> from <div class=\"fixed inset-0 z-50 flex items-center justify-center p-4\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n",
+      "evidence": ""
+    },
+    {
+      "id": "LAB-007",
+      "module": "Laboratory",
+      "desc": "Lab result preview works",
+      "expected": "Result preview screen",
+      "actual": "No laboratory result entry/preview screen exists",
+      "status": "NOT TESTED",
+      "notes": "Feature not implemented",
+      "evidence": ""
+    },
+    {
+      "id": "LAB-008",
+      "module": "Laboratory",
+      "desc": "Lab report printing works",
+      "expected": "Printable lab report",
+      "actual": "No print/report function exists for lab tests",
+      "status": "NOT TESTED",
+      "notes": "Feature not implemented",
+      "evidence": ""
+    },
+    {
+      "id": "STF-004",
+      "module": "Staff",
+      "desc": "Required-field validation on staff form",
+      "expected": "Empty submit shows 7 required errors; modal stays open",
+      "actual": "Assertion failed: expected \"New Staff\", got \"New Staf\"",
+      "status": "FAIL",
+      "notes": "expected \"New Staff\", got \"New Staf\"",
+      "evidence": ""
+    },
+    {
+      "id": "STF-005",
+      "module": "Staff",
+      "desc": "Future joining date is rejected",
+      "expected": "Joining date 2030-01-01 shows future-date error",
+      "actual": "\"Date cannot be in the future.\" shown; modal remained open",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "STF-006",
+      "module": "Staff",
+      "desc": "Salary rejects negatives and values above maximum",
+      "expected": "-100 -> negative error; 10000001 -> max error",
+      "actual": "-100 -> \"\"Amount cannot be negative.\" shown; modal remained open\"; 10000001 -> \"\"Value must not exceed 10000000.\" shown; modal remained open\"",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "STF-001",
+      "module": "Staff",
+      "desc": "Valid staff creation works",
+      "expected": "Toast, row added with STF- id and entered values",
+      "actual": "Toast \"Record saved successfully!\"; row \"STF-43012QA Staff MemberNurseGeneral Medicine₹30,000\"",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "STF-007",
+      "module": "Staff",
+      "desc": "Duplicate staff email is rejected",
+      "expected": "Existing email qa.staff@clinic.in shows duplicate error",
+      "actual": "\"This record already exists.\" shown; modal remained open",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "STF-009",
+      "module": "Staff",
+      "desc": "Staff search works",
+      "expected": "Search \"QA Staff\" returns 1 row; clearing restores 2 rows",
+      "actual": "Search \"QA Staff\" -> 1 row; cleared -> 2 rows",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "STF-002",
+      "module": "Staff",
+      "desc": "Staff editing works",
+      "expected": "Designation changed to Admin and salary to 35000; row updated",
+      "actual": "Assertion failed: expected \"Edit Staff\", got \"Edit Staf\"",
+      "status": "FAIL",
+      "notes": "expected \"Edit Staff\", got \"Edit Staf\"",
+      "evidence": ""
+    },
+    {
+      "id": "STF-003",
+      "module": "Staff",
+      "desc": "Staff deletion works",
+      "expected": "QA staff removed; seed staff remains",
+      "actual": "Assertion failed: locator.click: Timeout 6000ms exceeded.",
+      "status": "FAIL",
+      "notes": "locator.click: Timeout 6000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('tbody tr').filter({ hasText: 'QA Staff Member' }).first().locator('button[aria-label=\"Delete\"]')\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" aria-label=\"Delete\" class=\"rounded-md p-1.5 text-slate-500 hover:bg-red-50 hover:text-red-600\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div class=\"fixed inset-0 bg-slate-900/50 backdrop-blur-xs\"></div> from <div class=\"fixed inset-0 z-50 flex items-center justify-center p-4\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div class=\"fixed inset-0 bg-slate-900/50 backdrop-blur-xs\"></div> from <div class=\"fixed inset-0 z-50 flex items-center justify-center p-4\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    11 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <div class=\"fixed inset-0 bg-slate-900/50 backdrop-blur-xs\"></div> from <div class=\"fixed inset-0 z-50 flex items-center justify-center p-4\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n",
+      "evidence": ""
+    },
+    {
+      "id": "STF-008",
+      "module": "Staff",
+      "desc": "Staff attendance UI displays",
+      "expected": "Attendance tracking screen",
+      "actual": "No attendance UI exists",
+      "status": "NOT TESTED",
+      "notes": "Feature not implemented",
+      "evidence": ""
+    },
+    {
+      "id": "INV-004",
+      "module": "Inventory",
+      "desc": "Required-field validation on inventory form",
+      "expected": "Empty submit shows 6 required errors; modal stays open",
+      "actual": "6 required errors (itemName, category, quantity, unit, purchasePrice, supplier)",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "INV-005",
+      "module": "Inventory",
+      "desc": "Quantity rejects negative values and decimals",
+      "expected": "-1 -> negative error; 1.5 -> decimal precision error",
+      "actual": "-1 -> \"\"Amount cannot be negative.\" shown; modal remained open\"; 1.5 -> \"\"Maximum 0 decimal places allowed.\" shown; modal remained open\"",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "INV-006",
+      "module": "Inventory",
+      "desc": "Purchase price rejects negative values",
+      "expected": "-1 shows negative amount error",
+      "actual": "\"Amount cannot be negative.\" shown; modal remained open",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "INV-001",
+      "module": "Inventory",
+      "desc": "Valid inventory item creation works",
+      "expected": "Toast, row added with ITM- id and entered values",
+      "actual": "Toast \"Record saved successfully!\"; row \"QA Surgical MaskConsumables50 Pieces₹15QA Supplies\"",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "INV-009",
+      "module": "Inventory",
+      "desc": "Inventory search works",
+      "expected": "Search \"Surgical Mask\" returns 1 row; clearing restores 2 rows",
+      "actual": "Search \"Surgical Mask\" -> 1 row; cleared -> 2 rows",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "INV-002",
+      "module": "Inventory",
+      "desc": "Inventory item editing works",
+      "expected": "Quantity changed to 75 and supplier updated; row reflects both",
+      "actual": "Assertion failed: expected \"Edit Item\", got \"Edit Inventor\"",
+      "status": "FAIL",
+      "notes": "expected \"Edit Item\", got \"Edit Inventor\"",
+      "evidence": ""
+    },
+    {
+      "id": "INV-003",
+      "module": "Inventory",
+      "desc": "Inventory item deletion works",
+      "expected": "QA item removed; seed item remains",
+      "actual": "Assertion failed: locator.click: Timeout 6000ms exceeded.",
+      "status": "FAIL",
+      "notes": "locator.click: Timeout 6000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('tbody tr').filter({ hasText: 'QA Surgical Mask' }).first().locator('button[aria-label=\"Delete\"]')\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" aria-label=\"Delete\" class=\"rounded-md p-1.5 text-slate-500 hover:bg-red-50 hover:text-red-600\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div class=\"fixed inset-0 bg-slate-900/50 backdrop-blur-xs\"></div> from <div class=\"fixed inset-0 z-50 flex items-center justify-center p-4\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div class=\"fixed inset-0 bg-slate-900/50 backdrop-blur-xs\"></div> from <div class=\"fixed inset-0 z-50 flex items-center justify-center p-4\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    11 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <div class=\"fixed inset-0 bg-slate-900/50 backdrop-blur-xs\"></div> from <div class=\"fixed inset-0 z-50 flex items-center justify-center p-4\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n",
+      "evidence": ""
+    },
+    {
+      "id": "INV-007",
+      "module": "Inventory",
+      "desc": "Stock entry / stock exit workflow",
+      "expected": "Dedicated stock in/out actions with quantity adjustments",
+      "actual": "No stock entry/exit workflow exists; quantity is edited directly in the item form",
+      "status": "NOT TESTED",
+      "notes": "Feature not implemented",
+      "evidence": ""
+    },
+    {
+      "id": "INV-008",
+      "module": "Inventory",
+      "desc": "Stock movement history",
+      "expected": "Audit trail of stock changes",
+      "actual": "No stock history is recorded or displayed",
+      "status": "NOT TESTED",
+      "notes": "Feature not implemented",
+      "evidence": ""
+    },
+    {
+      "id": "EXP-004",
+      "module": "Expenses",
+      "desc": "Required-field validation on expense form",
+      "expected": "Empty submit shows 5 required errors; modal stays open",
+      "actual": "5 required errors (title, category, amount, date, paymentMethod)",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "EXP-005",
+      "module": "Expenses",
+      "desc": "Amount and title validation",
+      "expected": "Amount 0 -> min 0.01 error; -5 -> negative error; whitespace-only title -> required error",
+      "actual": "0 -> \"\"Value must be at least 0.01.\" shown; modal remained open\"; -5 -> \"\"Amount cannot be negative.\" shown; modal remained open\"; spaces title -> \"\"This field is required.\" shown; modal remained open\"",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "EXP-006",
+      "module": "Expenses",
+      "desc": "Future expense date is rejected",
+      "expected": "Date 2030-01-01 shows future-date error",
+      "actual": "\"Date cannot be in the future.\" shown; modal remained open",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "EXP-001",
+      "module": "Expenses",
+      "desc": "Valid expense creation works",
+      "expected": "Toast, row added with EXP- id, ₹1,250.5 amount and Cash method",
+      "actual": "Toast \"Record saved successfully!\"; row \"QA Test ExpenseSupplies₹1,250.52026-12-01Cash\"",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "EXP-007",
+      "module": "Expenses",
+      "desc": "Expense listing and search work",
+      "expected": "Search \"QA Test Expense\" returns 1 row; clearing restores 2 rows",
+      "actual": "Search -> 1 row; cleared -> 2 rows",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "EXP-002",
+      "module": "Expenses",
+      "desc": "Expense editing works",
+      "expected": "Title and amount updated in the row",
+      "actual": "Toast \"Record updated successfully!\"; row \"QA Test Expense UpdatedSupplies₹1,3002026-12-01Cash\"",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "EXP-003",
+      "module": "Expenses",
+      "desc": "Expense deletion works",
+      "expected": "QA expense removed; seed expense remains",
+      "actual": "Row removed; seed remains; confirmation dialog not shown",
+      "status": "PASS",
+      "notes": "No delete confirmation in baseline build",
+      "evidence": ""
+    },
+    {
+      "id": "AUTH-001",
+      "module": "Demo Auth",
+      "desc": "Empty demo auth submission is rejected",
+      "expected": "3 required errors; focus moves to email",
+      "actual": "3 required errors shown; focus on email",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "AUTH-002",
+      "module": "Demo Auth",
+      "desc": "Invalid email and weak password are rejected",
+      "expected": "bad-email + weak password -> email and password errors",
+      "actual": "email: \"Please enter a valid email address.\"; password: \"Password must be at least 8 characters with uppercase, lowercase, number, and special character.\"",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "AUTH-003",
+      "module": "Demo Auth",
+      "desc": "Mismatched confirm password is rejected",
+      "expected": "Different confirm password shows \"Passwords do not match.\"",
+      "actual": "\"Passwords do not match.\" shown; modal remained open",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "AUTH-005",
+      "module": "Demo Auth",
+      "desc": "Password strength meter reflects input",
+      "expected": "weak -> Weak, Strong@123 -> Very Strong",
+      "actual": "weak -> \"Strength: Weak\"; Strong@123 -> \"Strength: Very Strong\"",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "AUTH-004",
+      "module": "Demo Auth",
+      "desc": "Valid demo credentials update the demo user and persist after reload",
+      "expected": "Toast, header email updates, localStorage demo user saved, reload keeps it",
+      "actual": "Toast \"Demo account updated!\"; header shows qa.admin@clinic.in; localStorage=\"{\"email\":\"qa.admin@clinic.in\",\"role\":\"Clinic Admin (Demo)\"}\"; persisted after reload",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "LANG-001",
+      "module": "Multilingual",
+      "desc": "English validation messages display by default",
+      "expected": "Empty patient submit shows \"This field is required.\" in English",
+      "actual": "8 alerts reading \"This field is required.\"",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "LANG-002",
+      "module": "Multilingual",
+      "desc": "Switching to Bengali updates active validation errors without refresh",
+      "expected": "Errors switch to Bengali instantly; modal stays open",
+      "actual": "8 Bengali required messages rendered, e.g. \"এই ফিল্ডটি পূরণ করা আবশ্যক।\"",
+      "status": "PASS",
+      "notes": "Page heading, form labels and buttons remain English (see LANG-005)",
+      "evidence": ""
+    },
+    {
+      "id": "LANG-003",
+      "module": "Multilingual",
+      "desc": "Switching to Hindi updates active validation errors without refresh",
+      "expected": "Errors switch to Hindi instantly; modal stays open",
+      "actual": "8 Hindi required messages rendered, e.g. \"यह फ़ील्ड आवश्यक है।\"",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "LANG-006",
+      "module": "Multilingual",
+      "desc": "Entered form data remains intact across all language switches",
+      "expected": "Name and email values unchanged after en -> bn -> hi -> en without refresh",
+      "actual": "Name and email preserved through en -> bn -> hi -> en; no page refresh occurred",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "LANG-004",
+      "module": "Multilingual",
+      "desc": "Language selection persists after reload",
+      "expected": "Selecting hi then reloading keeps hi in selector and localStorage",
+      "actual": "hi persisted across reload (selector + clinic_erp_lang)",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "LANG-007",
+      "module": "Multilingual",
+      "desc": "Bengali validation errors do not overflow a 390px mobile viewport",
+      "expected": "At 390x844 with bn messages, no horizontal overflow and all 8 alerts visible",
+      "actual": "scrollWidth 390 <= 390; 8 Bengali alerts rendered at mobile width",
+      "status": "PASS",
+      "notes": "Screenshot 07 captured for both mobile and multilingual evidence",
+      "evidence": ""
+    },
+    {
+      "id": "LANG-005",
+      "module": "Multilingual",
+      "desc": "Full interface localization (nav, headings, labels, buttons, toasts)",
+      "expected": "All UI chrome translates to Bengali and Hindi",
+      "actual": "Only validation messages are localized. Navigation, headings, form labels, buttons and toasts remain English; the selector aria-label is \"Validation Language\"",
+      "status": "NOT TESTED",
+      "notes": "Partial i18n by design in current build — scope gap documented in Known Limitations",
+      "evidence": ""
+    },
+    {
+      "id": "UX-001",
+      "module": "UI/UX Audit",
+      "desc": "Dashboard two-panel grid follows 61.8 / 38.2 golden split",
+      "expected": "Major/minor panel width ratio ~1.618 (tolerance ±0.03) at 1440px",
+      "actual": "Panel widths 676.2px / 418.0px = 1.618 (phi 1.618)",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "UX-002",
+      "module": "UI/UX Audit",
+      "desc": "Card styling is consistent across KPI and chart panels",
+      "expected": "All dashboard cards share same border radius, border colour and shadow",
+      "actual": "6 cards share one style (16px|oklch(0.929 0.013 255.508)|rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, )",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "UX-003",
+      "module": "UI/UX Audit",
+      "desc": "Active sidebar navigation is clearly distinguishable",
+      "expected": "Active link has sky background and darker sky text vs inactive transparent/slate",
+      "actual": "Active: {\"color\":\"oklch(0.5 0.134 242.749)\",\"bg\":\"oklch(0.977 0.013 236.62)\"}; Inactive: {\"color\":\"oklch(0.446 0.043 257.281)\",\"bg\":\"rgba(0, 0, 0, 0)\"}",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "UX-004",
+      "module": "UI/UX Audit",
+      "desc": "Typography hierarchy is consistent",
+      "expected": "Page h2 24px/700, subtitle 14px, card headings 16px/700, KPI values 24px/700",
+      "actual": "h2 24px/700; subtitle 14px/400; card title 16px/700; KPI 24px/700",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "UX-005",
+      "module": "UI/UX Audit",
+      "desc": "No overlapping headings/actions or clipped content at desktop",
+      "expected": "On all 13 routes h2 does not intersect primary action button and content fits viewport",
+      "actual": "13 routes: no heading/button overlap; no horizontal overflow at 1440px",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "UX-006",
+      "module": "UI/UX Audit",
+      "desc": "Text contrast meets WCAG AA (>= 4.5:1) for key UI text",
+      "expected": "Body, subtitle, error text, active nav and primary button text all >= 4.5:1",
+      "actual": "Assertion failed: contrast below 4.5:1 -> subtitle 1.05:1, activeNav 1.03:1 (all: {\"body\":8.12,\"subtitle\":1.05,\"error\":20.63,\"activeNav\":1.03,\"primaryButton\":9.16})",
+      "status": "FAIL",
+      "notes": "contrast below 4.5:1 -> subtitle 1.05:1, activeNav 1.03:1 (all: {\"body\":8.12,\"subtitle\":1.05,\"error\":20.63,\"activeNav\":1.03,\"primaryButton\":9.16})",
+      "evidence": ""
+    },
+    {
+      "id": "UX-007",
+      "module": "UI/UX Audit",
+      "desc": "Toast notifications appear and auto-dismiss",
+      "expected": "Reset Demo Data shows toast; toast disappears within ~4s",
+      "actual": "Toast \"Demo data reset to defaults.\" appeared and auto-dismissed within 3.9s",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "UX-008",
+      "module": "UI/UX Audit",
+      "desc": "Modal exposes dialog semantics and closes with Escape",
+      "expected": "Modal container role=dialog, aria-modal=true, accessible name; Escape closes it",
+      "actual": "Assertion failed: no element with role=\"dialog\" found for open modal: expected 1, got 0",
+      "status": "FAIL",
+      "notes": "no element with role=\"dialog\" found for open modal: expected 1, got 0",
+      "evidence": ""
+    },
+    {
+      "id": "UX-009",
+      "module": "UI/UX Audit",
+      "desc": "Destructive delete requires confirmation and can be cancelled",
+      "expected": "Trash click opens alertdialog; Cancel keeps record; confirm Delete removes it",
+      "actual": "Assertion failed: locator.waitFor: Timeout 1200ms exceeded.",
+      "status": "FAIL",
+      "notes": "locator.waitFor: Timeout 1200ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[role=\"alertdialog\"]') to be visible\u001b[22m\n",
+      "evidence": "",
+      "console": [
+        "request: http://localhost:5173/favicon.svg net::ERR_ABORTED"
+      ]
+    },
+    {
+      "id": "UX-010",
+      "module": "UI/UX Audit",
+      "desc": "Modal titles are grammatically correct for all modules",
+      "expected": "Billing -> New Invoice, Pharmacy -> New Medicine, Laboratory -> New Lab Test, Staff -> New Staff, Inventory -> New Item",
+      "actual": "Assertion failed: modal title on /billing: expected \"New Invoice\", got \"New Billin\"",
+      "status": "FAIL",
+      "notes": "modal title on /billing: expected \"New Invoice\", got \"New Billin\"",
+      "evidence": ""
+    },
+    {
+      "id": "TECH-001",
+      "module": "Technical",
+      "desc": "All 13 routes load without console errors, page errors or failed requests",
+      "expected": "Full route sweep: 0 errors, 0 exceptions, 0 HTTP >= 400",
+      "actual": "Assertion failed: console errors: none; page errors: none; failed requests: http://localhost:5173/favicon.svg net::ERR_ABORTED",
+      "status": "FAIL",
+      "notes": "console errors: none; page errors: none; failed requests: http://localhost:5173/favicon.svg net::ERR_ABORTED",
+      "evidence": "",
+      "console": [
+        "request: http://localhost:5173/favicon.svg net::ERR_ABORTED"
+      ]
+    },
+    {
+      "id": "TECH-002",
+      "module": "Technical",
+      "desc": "No React key warnings or list-rendering warnings in console",
+      "expected": "0 console warnings mentioning keys/lists/React render issues",
+      "actual": "0 React key/nesting warnings; total console warnings observed in session: 0",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "TECH-003",
+      "module": "Technical",
+      "desc": "No broken local assets (favicon, images, scripts)",
+      "expected": "favicon.svg returns 200; no <img> with naturalWidth 0; no failed asset requests",
+      "actual": "Assertion failed: asset request failures: http://localhost:5173/favicon.svg net::ERR_ABORTED | http://localhost:5173/favicon.svg net::ERR_ABORTED | http://localhost:5173/favicon.svg net::ERR_ABORTED | http://localhost:5173/favicon.svg net::ERR_ABORTED | http://localhost:5173/favicon.svg net::ERR_ABORTED | http://localhost:5173/favicon.svg net::ERR_ABORTED | http://localhost:5173/favicon.svg net::ERR_ABORTED | http://localhost:5173/favicon.svg net::ERR_ABORTED",
+      "status": "FAIL",
+      "notes": "asset request failures: http://localhost:5173/favicon.svg net::ERR_ABORTED | http://localhost:5173/favicon.svg net::ERR_ABORTED | http://localhost:5173/favicon.svg net::ERR_ABORTED | http://localhost:5173/favicon.svg net::ERR_ABORTED | http://localhost:5173/favicon.svg net::ERR_ABORTED | http://localhost:5173/favicon.svg net::ERR_ABORTED | http://localhost:5173/favicon.svg net::ERR_ABORTED | http://localhost:5173/favicon.svg net::ERR_ABORTED",
+      "evidence": ""
+    },
+    {
+      "id": "TECH-004",
+      "module": "Technical",
+      "desc": "localStorage stores all 10 module datasets as valid JSON",
+      "expected": "clinic_erp_golden_data_v1 parses and has 10 arrays",
+      "actual": "10 arrays present: patients=2, doctors=2, appointments=1, prescriptions=1, billing=1, pharmacy=1, laboratory=1, staff=1, inventory=1, expenses=1",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "TECH-005",
+      "module": "Technical",
+      "desc": "Corrupt localStorage data falls back to seed without crashing",
+      "expected": "Invalid JSON in storage -> app reloads with seed data and no page error",
+      "actual": "Corrupt JSON handled by try/catch; seed dashboard (4 KPIs) and 2 seed patients loaded; storage rewritten with valid data",
+      "status": "PASS",
+      "notes": "",
+      "evidence": "",
+      "console": [
+        "request: http://localhost:5173/favicon.svg net::ERR_ABORTED"
+      ]
+    },
+    {
+      "id": "TECH-006",
+      "module": "Technical",
+      "desc": "GSAP animation is cleaned up on unmount",
+      "expected": "Dashboard.jsx uses gsap.context and returns ctx.revert() cleanup",
+      "actual": "Dashboard GSAP animation wrapped in gsap.context with \"return () => ctx.revert()\"; AppLayout uses Framer Motion AnimatePresence only",
+      "status": "PASS",
+      "notes": "Toast timer leak was found in AppLayout/ClinicContext by code review (see BUG list)",
+      "evidence": ""
+    },
+    {
+      "id": "TECH-007",
+      "module": "Technical",
+      "desc": "Every form control has an associated visible label",
+      "expected": "All 10 patient modal controls resolve to a non-empty <label for>",
+      "actual": "10/10 controls labelled: Full Name, Email Address, Phone (+91), Date of Birth, Gender, Blood Group, Emergency Contact, PIN Code, Address, Medical History",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "TECH-008",
+      "module": "Technical",
+      "desc": "Keyboard tab order reaches navigation and moves predictably",
+      "expected": "First Tab focuses the active sidebar link; subsequent Tabs move focus to new elements",
+      "actual": "Assertion failed: first Tab focused {\"tag\":\"svg\",\"text\":\"PharmacyLab TestsStaffInventory01234\"}",
+      "status": "FAIL",
+      "notes": "first Tab focused {\"tag\":\"svg\",\"text\":\"PharmacyLab TestsStaffInventory01234\"}",
+      "evidence": ""
+    },
+    {
+      "id": "TECH-009",
+      "module": "Technical",
+      "desc": "Enter key submits the form and surfaces validation errors",
+      "expected": "Pressing Enter in the name field triggers validation (8 required alerts)",
+      "actual": "Enter in name field submitted form; 8 required alerts appeared; modal stayed open",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "TECH-010",
+      "module": "Technical",
+      "desc": "Production build succeeds",
+      "expected": "npm run build exits 0 and writes dist/index.html + JS/CSS bundles",
+      "actual": "vite build exited 0; dist/index.html present; warning: main JS chunk > 500 kB",
+      "status": "PASS",
+      "notes": "dist/index.html                   0.45 kB │ gzip:   0.29 kB | dist/assets/index-BNTklgQI.css   27.58 kB │ gzip:   5.85 kB | dist/assets/index-DwxT6cy8.js   998.28 kB │ gzip: 306.19 kB | ✓ built in 3.31s | (!) Some chunks are larger than 500 kB after minification. Consider:",
+      "evidence": ""
+    },
+    {
+      "id": "TECH-011",
+      "module": "Technical",
+      "desc": "Linter runs successfully",
+      "expected": "npm run lint exits 0 (warnings allowed but reported)",
+      "actual": "oxlint exited 0 with 5 warning line(s)",
+      "status": "PASS",
+      "notes": "src/validation/commonRules.js:4:36: warning eslint(no-misleading-character-class): Unexpected combining class in character class. help: Replace the character with its normalized form (NFC) or use Unic | src/pages/BillingPage.jsx:16:51: warning react(purity): Cannot call impure function during render help: `Math.random` is an impure function. Calling an impure function can produce unstable results tha | src/context/ClinicContext.jsx:97:17: warning react(only-export-components): Fast refresh only works when a file only exports components. Use a new file to share constants or functions between componen | src/hooks/useValidatedForm.js:12:5: warning react(set-state-in-effect): Calling setState synchronously within an effect can trigger cascading renders help: Effects should synchronize React with extern | src/hooks/useValidatedForm.js:15:35: warning react-hooks(exhaustive-deps): React Hook useEffect has missing dependencies: 'schema', 'context', and 'values' help: Either include it or remove the depend",
+      "evidence": ""
+    },
+    {
+      "id": "TECH-012",
+      "module": "Technical",
+      "desc": "Authentication security / protected routes",
+      "expected": "Real authentication, session security and route guards",
+      "actual": "Frontend-only demo auth; no backend, no route guards, no credential security claimed",
+      "status": "NOT TESTED",
+      "notes": "Out of scope for this frontend-only demonstration",
+      "evidence": ""
+    },
+    {
+      "id": "TECH-013",
+      "module": "Technical",
+      "desc": "Delete confirmation dialog is keyboard accessible (Escape cancels)",
+      "expected": "Escape closes the delete confirmation without deleting",
+      "actual": "Assertion failed: locator.waitFor: Timeout 1200ms exceeded.",
+      "status": "FAIL",
+      "notes": "locator.waitFor: Timeout 1200ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[role=\"alertdialog\"]') to be visible\u001b[22m\n",
+      "evidence": ""
+    },
+    {
+      "id": "RESP-001",
+      "module": "Responsive",
+      "desc": "Desktop 1440x900: all 13 routes render without horizontal overflow or clipped content",
+      "expected": "All 13 routes: scrollWidth <= 1440px, heading visible, main height > 100px; sidebar visible on desktop and off-canvas below 1024px",
+      "actual": "13 routes checked at 1440x900; no horizontal overflow; all headings present; sidebar visible (static)",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "RESP-002",
+      "module": "Responsive",
+      "desc": "Laptop 1366x768: all 13 routes render without horizontal overflow or clipped content",
+      "expected": "All 13 routes: scrollWidth <= 1366px, heading visible, main height > 100px; sidebar visible on desktop and off-canvas below 1024px",
+      "actual": "13 routes checked at 1366x768; no horizontal overflow; all headings present; sidebar visible (static)",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "RESP-003",
+      "module": "Responsive",
+      "desc": "Tablet 768x1024: all 13 routes render without horizontal overflow or clipped content",
+      "expected": "All 13 routes: scrollWidth <= 768px, heading visible, main height > 100px; sidebar visible on desktop and off-canvas below 1024px",
+      "actual": "13 routes checked at 768x1024; no horizontal overflow; all headings present; sidebar off-canvas",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "RESP-004",
+      "module": "Responsive",
+      "desc": "Mobile 390x844: all 13 routes render without horizontal overflow or clipped content",
+      "expected": "All 13 routes: scrollWidth <= 390px, heading visible, main height > 100px; sidebar visible on desktop and off-canvas below 1024px",
+      "actual": "13 routes checked at 390x844; no horizontal overflow; all headings present; sidebar off-canvas",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "RESP-005",
+      "module": "Responsive",
+      "desc": "Small Mobile 360x800: all 13 routes render without horizontal overflow or clipped content",
+      "expected": "All 13 routes: scrollWidth <= 360px, heading visible, main height > 100px; sidebar visible on desktop and off-canvas below 1024px",
+      "actual": "13 routes checked at 360x800; no horizontal overflow; all headings present; sidebar off-canvas",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "RESP-006",
+      "module": "Responsive",
+      "desc": "Mobile sidebar drawer opens, navigates, and closes (nav + overlay)",
+      "expected": "At 390x844: menu opens drawer; nav click navigates and closes; overlay click closes",
+      "actual": "Drawer opened at x=0, navigated to /patients and closed, reopened and closed via overlay click",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "RESP-007",
+      "module": "Responsive",
+      "desc": "Patient modal fits and scrolls inside a 390x844 mobile viewport",
+      "expected": "Modal width <= viewport, x >= 0, height <= 90vh; submit button reachable",
+      "actual": "Modal 356x755 at x=17, y=46; page scrollWidth 390 <= 390; submit reachable at y=738; 8 required-field alerts also verified at 390px in LANG-007",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "RESP-008",
+      "module": "Responsive",
+      "desc": "Dashboard KPI cards reflow: 4 columns desktop, 2 tablet, 1 mobile",
+      "expected": "Distinct x positions: 4 at 1440, 2 at 768, 1 at 390",
+      "actual": "KPI columns: 1440px -> 4, 768px -> 2, 390px -> 1",
+      "status": "PASS",
+      "notes": "",
+      "evidence": ""
+    },
+    {
+      "id": "RESP-009",
+      "module": "Responsive",
+      "desc": "Wide tables stay inside a horizontal scroll container on mobile (no page overflow)",
+      "expected": "At 390x844 on Billing, table wrapper scrollWidth may exceed clientWidth; document scrollWidth <= 390",
+      "actual": "Assertion failed: table extends beyond viewport: right=490",
+      "status": "FAIL",
+      "notes": "table extends beyond viewport: right=490",
+      "evidence": ""
+    },
+    {
+      "id": "RESP-010",
+      "module": "Responsive",
+      "desc": "Touch targets are adequately sized on mobile",
+      "expected": "Primary sidebar nav rows >= 40px high; row action icon buttons >= 28x28px (44px recommended)",
+      "actual": "Assertion failed: sidebar nav rows are 36px high (< 40px)",
+      "status": "FAIL",
+      "notes": "sidebar nav rows are 36px high (< 40px)",
+      "evidence": ""
+    },
+    {
+      "id": "REP-001",
+      "module": "Reports",
+      "desc": "Daily revenue report",
+      "expected": "Feature available as described in the QA scope",
+      "actual": "Feature not implemented in the current build",
+      "status": "NOT TESTED",
+      "notes": "No Reports module or route exists in the current build.",
+      "evidence": ""
+    },
+    {
+      "id": "REP-002",
+      "module": "Reports",
+      "desc": "Monthly revenue report",
+      "expected": "Feature available as described in the QA scope",
+      "actual": "Feature not implemented in the current build",
+      "status": "NOT TESTED",
+      "notes": "No Reports module or route exists in the current build.",
+      "evidence": ""
+    },
+    {
+      "id": "REP-003",
+      "module": "Reports",
+      "desc": "Annual revenue report",
+      "expected": "Feature available as described in the QA scope",
+      "actual": "Feature not implemented in the current build",
+      "status": "NOT TESTED",
+      "notes": "No Reports module or route exists in the current build.",
+      "evidence": ""
+    },
+    {
+      "id": "REP-004",
+      "module": "Reports",
+      "desc": "Patient report",
+      "expected": "Feature available as described in the QA scope",
+      "actual": "Feature not implemented in the current build",
+      "status": "NOT TESTED",
+      "notes": "No patient analytics/report screen exists.",
+      "evidence": ""
+    },
+    {
+      "id": "REP-005",
+      "module": "Reports",
+      "desc": "Doctor report",
+      "expected": "Feature available as described in the QA scope",
+      "actual": "Feature not implemented in the current build",
+      "status": "NOT TESTED",
+      "notes": "No doctor performance report exists.",
+      "evidence": ""
+    },
+    {
+      "id": "REP-006",
+      "module": "Reports",
+      "desc": "Appointment report",
+      "expected": "Feature available as described in the QA scope",
+      "actual": "Feature not implemented in the current build",
+      "status": "NOT TESTED",
+      "notes": "No appointment report exists.",
+      "evidence": ""
+    },
+    {
+      "id": "REP-007",
+      "module": "Reports",
+      "desc": "Payment report",
+      "expected": "Feature available as described in the QA scope",
+      "actual": "Feature not implemented in the current build",
+      "status": "NOT TESTED",
+      "notes": "No payment report exists.",
+      "evidence": ""
+    },
+    {
+      "id": "REP-008",
+      "module": "Reports",
+      "desc": "Expense report",
+      "expected": "Feature available as described in the QA scope",
+      "actual": "Feature not implemented in the current build",
+      "status": "NOT TESTED",
+      "notes": "No expense report exists.",
+      "evidence": ""
+    },
+    {
+      "id": "REP-009",
+      "module": "Reports",
+      "desc": "Pharmacy report",
+      "expected": "Feature available as described in the QA scope",
+      "actual": "Feature not implemented in the current build",
+      "status": "NOT TESTED",
+      "notes": "No pharmacy/inventory report exists.",
+      "evidence": ""
+    },
+    {
+      "id": "REP-010",
+      "module": "Reports",
+      "desc": "Report date-range filters, charts, tables and print output",
+      "expected": "Feature available as described in the QA scope",
+      "actual": "Feature not implemented in the current build",
+      "status": "NOT TESTED",
+      "notes": "No reporting UI, filters or print functions exist.",
+      "evidence": ""
+    }
+  ],
+  "session": {
+    "consoleErrors": [],
+    "pageErrors": [],
+    "failedRequests": [
+      "http://localhost:5173/favicon.svg net::ERR_ABORTED",
+      "http://localhost:5173/favicon.svg net::ERR_ABORTED",
+      "http://localhost:5173/favicon.svg net::ERR_ABORTED",
+      "http://localhost:5173/favicon.svg net::ERR_ABORTED",
+      "http://localhost:5173/favicon.svg net::ERR_ABORTED",
+      "http://localhost:5173/favicon.svg net::ERR_ABORTED",
+      "http://localhost:5173/favicon.svg net::ERR_ABORTED",
+      "http://localhost:5173/favicon.svg net::ERR_ABORTED",
+      "http://localhost:5173/favicon.svg net::ERR_ABORTED"
+    ],
+    "warningCount": 0,
+    "warnings": []
+  }
+}

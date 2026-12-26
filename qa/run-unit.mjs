@@ -1,0 +1,14 @@
+import { createRequire } from 'node:module';
+const require = createRequire(import.meta.url);
+const { chromium } = require('C:/Users/Admin/AppData/Local/npm-cache/_npx/e41f203b7505f1fb/node_modules/playwright');
+const browser = await chromium.launch({ executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe', headless: true });
+const page = await browser.newPage();
+page.on('console', (m) => { if (m.type() === 'error') console.log('CONSOLE ERR:', m.text()); });
+page.on('pageerror', (e) => console.log('PAGEERROR:', e.message));
+await page.goto('http://localhost:5173/qa/unit.html', { waitUntil: 'networkidle' });
+await page.waitForFunction(() => window.__unitDone === true, null, { timeout: 15000 });
+const res = await page.evaluate(() => window.__unitResults);
+console.log('TOTAL', res.length, 'PASS', res.filter(r => r.status === 'PASS').length, 'FAIL', res.filter(r => r.status === 'FAIL').length);
+res.filter(r => r.status === 'FAIL').forEach(r => console.log('FAIL', r.id, '::', r.actual));
+require('fs').writeFileSync('reports/unit-results.json', JSON.stringify(res, null, 2));
+await browser.close();
